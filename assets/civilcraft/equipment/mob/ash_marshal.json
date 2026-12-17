@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:mob/ash_marshal"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:mob/ash_marshal"
+      }
+    ]
+  }
+}

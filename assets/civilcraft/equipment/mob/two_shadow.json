@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:mob/two_shadow"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:mob/two_shadow"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "civilcraft:item/flat/brim_without_a_hat"
+	}
+}

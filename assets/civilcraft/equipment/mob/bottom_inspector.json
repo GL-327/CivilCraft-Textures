@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:mob/bottom_inspector"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:mob/bottom_inspector"
+      }
+    ]
+  }
+}

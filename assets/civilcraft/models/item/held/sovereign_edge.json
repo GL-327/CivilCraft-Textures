@@ -1,0 +1,73 @@
+{
+	"parent": "civilcraft:item/sovereign_edge",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				-35.0
+			],
+			"translation": [
+				0.9,
+				-1.075,
+				0.658
+			],
+			"scale": [
+				0.73,
+				0.73,
+				0.73
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				25.611,
+				-65.752,
+				36.092
+			],
+			"translation": [
+				-2.336,
+				5.805,
+				-2.246
+			],
+			"scale": [
+				0.632,
+				0.632,
+				0.632
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				35.0
+			],
+			"translation": [
+				0.9,
+				-1.075,
+				0.658
+			],
+			"scale": [
+				0.73,
+				0.73,
+				0.73
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				-154.389,
+				65.752,
+				143.908
+			],
+			"translation": [
+				-2.336,
+				5.805,
+				-2.246
+			],
+			"scale": [
+				0.632,
+				0.632,
+				0.632
+			]
+		}
+	}
+}

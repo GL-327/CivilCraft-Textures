@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:mob/overgrowth_twicegrown"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:mob/overgrowth_twicegrown"
+      }
+    ]
+  }
+}

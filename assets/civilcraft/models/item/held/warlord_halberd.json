@@ -1,0 +1,73 @@
+{
+	"parent": "civilcraft:item/warlord_halberd",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				6.0
+			],
+			"translation": [
+				0.9,
+				-7.888,
+				1.192
+			],
+			"scale": [
+				0.7,
+				0.7,
+				0.7
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				-61.713,
+				-56.001,
+				21.48
+			],
+			"translation": [
+				-1.009,
+				3.007,
+				-2.042
+			],
+			"scale": [
+				0.55,
+				0.55,
+				0.55
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				-6.0
+			],
+			"translation": [
+				0.9,
+				-7.888,
+				1.192
+			],
+			"scale": [
+				0.7,
+				0.7,
+				0.7
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				118.287,
+				56.001,
+				158.52
+			],
+			"translation": [
+				-1.009,
+				3.007,
+				-2.042
+			],
+			"scale": [
+				0.55,
+				0.55,
+				0.55
+			]
+		}
+	}
+}

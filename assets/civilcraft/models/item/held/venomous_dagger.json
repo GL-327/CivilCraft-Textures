@@ -1,0 +1,73 @@
+{
+	"parent": "civilcraft:item/venomous_dagger",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				10.0
+			],
+			"translation": [
+				0.9,
+				3.476,
+				-0.342
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				-50.0,
+				-75.0,
+				-0.0
+			],
+			"translation": [
+				-0.35,
+				0.874,
+				-4.675
+			],
+			"scale": [
+				0.72,
+				0.72,
+				0.72
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				-10.0
+			],
+			"translation": [
+				0.9,
+				3.476,
+				-0.342
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				130.0,
+				75.0,
+				180.0
+			],
+			"translation": [
+				-0.35,
+				0.874,
+				-4.675
+			],
+			"scale": [
+				0.72,
+				0.72,
+				0.72
+			]
+		}
+	}
+}

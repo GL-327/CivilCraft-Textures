@@ -1,0 +1,389 @@
+{
+	"providers": [
+		{
+			"type": "space",
+			"advances": {
+				"\uf210": 1,
+				"\uf220": -1,
+				"\uf211": 2,
+				"\uf221": -2,
+				"\uf212": 4,
+				"\uf222": -4,
+				"\uf213": 8,
+				"\uf223": -8,
+				"\uf214": 16,
+				"\uf224": -16,
+				"\uf215": 32,
+				"\uf225": -32,
+				"\uf216": 64,
+				"\uf226": -64,
+				"\uf217": 128,
+				"\uf227": -128,
+				"\uf218": 256,
+				"\uf228": -256,
+				"\uf219": 512,
+				"\uf229": -512
+			}
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/panel_1.png",
+			"ascent": 13,
+			"height": 132,
+			"chars": [
+				"\ue901"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/plain_1.png",
+			"ascent": 13,
+			"height": 132,
+			"chars": [
+				"\ue911"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/panel_2.png",
+			"ascent": 13,
+			"height": 150,
+			"chars": [
+				"\ue902"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/plain_2.png",
+			"ascent": 13,
+			"height": 150,
+			"chars": [
+				"\ue912"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/panel_3.png",
+			"ascent": 13,
+			"height": 168,
+			"chars": [
+				"\ue903"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/plain_3.png",
+			"ascent": 13,
+			"height": 168,
+			"chars": [
+				"\ue913"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/panel_4.png",
+			"ascent": 13,
+			"height": 186,
+			"chars": [
+				"\ue904"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/plain_4.png",
+			"ascent": 13,
+			"height": 186,
+			"chars": [
+				"\ue914"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/panel_5.png",
+			"ascent": 13,
+			"height": 204,
+			"chars": [
+				"\ue905"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/plain_5.png",
+			"ascent": 13,
+			"height": 204,
+			"chars": [
+				"\ue915"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/panel_6.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue906"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/plain_6.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue916"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/hub.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue920"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/craft.png",
+			"ascent": 13,
+			"height": 204,
+			"chars": [
+				"\ue921"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue922"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_node.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue923"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_done.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue924"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_set.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue926"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_unlocks_0.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue940"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_unlocks_1.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue941"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_unlocks_2.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue942"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_unlocks_3.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue943"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_unlocks_4.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue944"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_unlocks_5.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue945"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_unlocks_6.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue946"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_unlocks_7.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue947"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_unlocks_8.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue948"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_unlocks_9.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue949"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_1.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue931"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_2.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue932"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_3.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue933"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_4.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue934"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_5.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue935"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_6.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue936"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_7.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue937"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_8.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue938"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_9.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue939"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_10.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue93a"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_11.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue93b"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "civilcraft:gui/research_branch_12.png",
+			"ascent": 13,
+			"height": 222,
+			"chars": [
+				"\ue93c"
+			]
+		}
+	]
+}

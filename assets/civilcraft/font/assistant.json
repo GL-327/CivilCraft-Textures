@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "civilcraft:mica/mascot.png",
+      "ascent": 12,
+      "height": 16,
+      "chars": ["\uE000"]
+    }
+  ]
+}

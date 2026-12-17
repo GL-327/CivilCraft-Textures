@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "civilcraft:item/flat/pale_oak_chestplate"
+	}
+}

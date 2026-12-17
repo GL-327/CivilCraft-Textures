@@ -1,0 +1,138 @@
+{
+	"textures": {
+		"t0": "civilcraft:item/mat/glass_purple",
+		"t1": "civilcraft:item/mat/obsidian",
+		"t2": "civilcraft:item/mat/netherite",
+		"particle": "civilcraft:item/mat/glass_purple"
+	},
+	"elements": [
+		{"from": [4.76, 4.76, 4.76], "to": [11.24, 11.24, 11.24], "faces": {"north": {"uv": [0.0, 0.0, 6.48, 6.48], "texture": "#t0"}, "south": {"uv": [0.0, 0.0, 6.48, 6.48], "texture": "#t0"}, "east": {"uv": [0.0, 0.0, 6.48, 6.48], "texture": "#t0"}, "west": {"uv": [0.0, 0.0, 6.48, 6.48], "texture": "#t0"}, "up": {"uv": [0.0, 0.0, 6.48, 6.48], "texture": "#t0"}, "down": {"uv": [0.0, 0.0, 6.48, 6.48], "texture": "#t0"}}},
+		{"from": [3.5, 5.75, 5.75], "to": [12.5, 10.25, 10.25], "faces": {"north": {"uv": [0.0, 0.0, 9.0, 4.5], "texture": "#t0"}, "south": {"uv": [0.0, 0.0, 9.0, 4.5], "texture": "#t0"}, "east": {"uv": [0.0, 0.0, 4.5, 4.5], "texture": "#t0"}, "west": {"uv": [0.0, 0.0, 4.5, 4.5], "texture": "#t0"}, "up": {"uv": [0.0, 0.0, 9.0, 4.5], "texture": "#t0"}, "down": {"uv": [0.0, 0.0, 9.0, 4.5], "texture": "#t0"}}},
+		{"from": [5.75, 3.5, 5.75], "to": [10.25, 12.5, 10.25], "faces": {"north": {"uv": [0.0, 0.0, 4.5, 9.0], "texture": "#t0"}, "south": {"uv": [0.0, 0.0, 4.5, 9.0], "texture": "#t0"}, "east": {"uv": [0.0, 0.0, 4.5, 9.0], "texture": "#t0"}, "west": {"uv": [0.0, 0.0, 4.5, 9.0], "texture": "#t0"}, "up": {"uv": [0.0, 0.0, 4.5, 4.5], "texture": "#t0"}, "down": {"uv": [0.0, 0.0, 4.5, 4.5], "texture": "#t0"}}},
+		{"from": [5.75, 5.75, 3.5], "to": [10.25, 10.25, 12.5], "faces": {"north": {"uv": [0.0, 0.0, 4.5, 4.5], "texture": "#t0"}, "south": {"uv": [0.0, 0.0, 4.5, 4.5], "texture": "#t0"}, "east": {"uv": [0.0, 0.0, 9.0, 4.5], "texture": "#t0"}, "west": {"uv": [0.0, 0.0, 9.0, 4.5], "texture": "#t0"}, "up": {"uv": [0.0, 0.0, 4.5, 9.0], "texture": "#t0"}, "down": {"uv": [0.0, 0.0, 4.5, 9.0], "texture": "#t0"}}},
+		{"from": [6.65, 6.65, 3.3], "to": [9.35, 9.35, 12.7], "light_emission": 15, "faces": {"north": {"uv": [0.0, 0.0, 2.7, 2.7], "texture": "#t1"}, "south": {"uv": [0.0, 0.0, 2.7, 2.7], "texture": "#t1"}, "east": {"uv": [0.0, 0.0, 9.4, 2.7], "texture": "#t1"}, "west": {"uv": [0.0, 0.0, 9.4, 2.7], "texture": "#t1"}, "up": {"uv": [0.0, 0.0, 2.7, 9.4], "texture": "#t1"}, "down": {"uv": [0.0, 0.0, 2.7, 9.4], "texture": "#t1"}}},
+		{"from": [3.3, 6.65, 6.65], "to": [12.7, 9.35, 9.35], "light_emission": 15, "faces": {"north": {"uv": [0.0, 0.0, 9.4, 2.7], "texture": "#t1"}, "south": {"uv": [0.0, 0.0, 9.4, 2.7], "texture": "#t1"}, "east": {"uv": [0.0, 0.0, 2.7, 2.7], "texture": "#t1"}, "west": {"uv": [0.0, 0.0, 2.7, 2.7], "texture": "#t1"}, "up": {"uv": [0.0, 0.0, 9.4, 2.7], "texture": "#t1"}, "down": {"uv": [0.0, 0.0, 9.4, 2.7], "texture": "#t1"}}},
+		{"from": [2.3, 7.3, 2.3], "to": [13.7, 8.7, 13.7], "rotation": {"origin": [8, 8, 8], "axis": "z", "angle": 18}, "faces": {"north": {"uv": [0.0, 7.3, 11.4, 8.7], "texture": "#t2"}, "south": {"uv": [0.0, 7.3, 11.4, 8.7], "texture": "#t2"}, "east": {"uv": [0.0, 7.3, 11.4, 8.7], "texture": "#t2"}, "west": {"uv": [0.0, 7.3, 11.4, 8.7], "texture": "#t2"}, "up": {"uv": [0.0, 0.0, 11.4, 11.4], "texture": "#t2"}, "down": {"uv": [0.0, 0.0, 11.4, 11.4], "texture": "#t2"}}}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				75.0,
+				45.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				2.5,
+				0.0
+			],
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				75.0,
+				315.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				2.5,
+				0.0
+			],
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				0.0,
+				45.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				1.0,
+				-1.0
+			],
+			"scale": [
+				0.35,
+				0.35,
+				0.35
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				0.0,
+				315.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				1.0,
+				-1.0
+			],
+			"scale": [
+				0.35,
+				0.35,
+				0.35
+			]
+		},
+		"gui": {
+			"rotation": [
+				30.0,
+				225.0,
+				0.0
+			],
+			"translation": [
+				-0.0,
+				-0.0,
+				0.0
+			],
+			"scale": [
+				0.936,
+				0.936,
+				0.936
+			]
+		},
+		"ground": {
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				3.0,
+				0.0
+			],
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			]
+		},
+		"fixed": {
+			"rotation": [
+				0.0,
+				180.0,
+				0.0
+			],
+			"translation": [
+				-0.0,
+				-0.0,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		}
+	}
+}

@@ -1,0 +1,73 @@
+{
+	"parent": "civilcraft:item/cinderwake_greatsword",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				-35.0
+			],
+			"translation": [
+				0.9,
+				0.802,
+				1.972
+			],
+			"scale": [
+				0.7,
+				0.7,
+				0.7
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				25.611,
+				-65.752,
+				36.092
+			],
+			"translation": [
+				-2.929,
+				8.163,
+				-2.577
+			],
+			"scale": [
+				0.632,
+				0.632,
+				0.632
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				35.0
+			],
+			"translation": [
+				0.9,
+				0.802,
+				1.972
+			],
+			"scale": [
+				0.7,
+				0.7,
+				0.7
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				-154.389,
+				65.752,
+				143.908
+			],
+			"translation": [
+				-2.929,
+				8.163,
+				-2.577
+			],
+			"scale": [
+				0.632,
+				0.632,
+				0.632
+			]
+		}
+	}
+}

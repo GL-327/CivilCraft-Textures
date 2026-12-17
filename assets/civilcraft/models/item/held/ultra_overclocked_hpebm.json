@@ -1,0 +1,73 @@
+{
+	"parent": "civilcraft:item/ultra_overclocked_hpebm",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				-4.0
+			],
+			"translation": [
+				0.9,
+				3.716,
+				0.851
+			],
+			"scale": [
+				0.864,
+				0.864,
+				0.864
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				-82.306,
+				2.198,
+				15.852
+			],
+			"translation": [
+				-1.876,
+				1.947,
+				-7.056
+			],
+			"scale": [
+				0.552,
+				0.552,
+				0.552
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				4.0
+			],
+			"translation": [
+				0.9,
+				3.716,
+				0.851
+			],
+			"scale": [
+				0.864,
+				0.864,
+				0.864
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				97.694,
+				-2.198,
+				164.148
+			],
+			"translation": [
+				-1.876,
+				1.947,
+				-7.056
+			],
+			"scale": [
+				0.552,
+				0.552,
+				0.552
+			]
+		}
+	}
+}

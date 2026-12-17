@@ -1,0 +1,81 @@
+{
+	"parent": "civilcraft:item/coring_drill",
+	"textures": {
+		"s0": "civilcraft:item/mat/steel_spin",
+		"s1": "civilcraft:item/mat/void_matter_spin",
+		"s2": "civilcraft:item/mat/blued_steel_spin",
+		"s3": "civilcraft:item/mat/dark_iron_spin",
+		"s4": "civilcraft:item/mat/silver_spin",
+		"s5": "civilcraft:item/mat/gold_spin"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				-4.0
+			],
+			"translation": [
+				0.9,
+				5.761,
+				0.889
+			],
+			"scale": [
+				0.796,
+				0.796,
+				0.796
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				-82.306,
+				2.198,
+				15.852
+			],
+			"translation": [
+				-1.91,
+				1.964,
+				-9.674
+			],
+			"scale": [
+				0.476,
+				0.476,
+				0.476
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				4.0
+			],
+			"translation": [
+				0.9,
+				5.761,
+				0.889
+			],
+			"scale": [
+				0.796,
+				0.796,
+				0.796
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				97.694,
+				-2.198,
+				164.148
+			],
+			"translation": [
+				-1.91,
+				1.964,
+				-9.674
+			],
+			"scale": [
+				0.476,
+				0.476,
+				0.476
+			]
+		}
+	}
+}

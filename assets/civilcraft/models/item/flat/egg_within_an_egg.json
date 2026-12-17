@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "civilcraft:item/flat/egg_within_an_egg"
+	}
+}

@@ -1,0 +1,73 @@
+{
+	"parent": "civilcraft:item/riftbinder_staff",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				-80.0
+			],
+			"translation": [
+				0.9,
+				-1.929,
+				-3.066
+			],
+			"scale": [
+				0.713,
+				0.713,
+				0.713
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				-0.0,
+				-60.0,
+				10.0
+			],
+			"translation": [
+				-3.371,
+				3.203,
+				-4.642
+			],
+			"scale": [
+				0.55,
+				0.55,
+				0.55
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				80.0
+			],
+			"translation": [
+				0.9,
+				-1.929,
+				-3.066
+			],
+			"scale": [
+				0.713,
+				0.713,
+				0.713
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				-180.0,
+				60.0,
+				170.0
+			],
+			"translation": [
+				-3.371,
+				3.203,
+				-4.642
+			],
+			"scale": [
+				0.55,
+				0.55,
+				0.55
+			]
+		}
+	}
+}

@@ -1,0 +1,76 @@
+{
+	"parent": "civilcraft:item/held/hpebm_mk3",
+	"textures": {
+		"t6": "civilcraft:block/energy_blue_hum"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				90.0
+			],
+			"translation": [
+				0.9,
+				-1.3,
+				-5.029
+			],
+			"scale": [
+				0.95,
+				0.95,
+				0.95
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				-62.201,
+				-0.567,
+				27.767
+			],
+			"translation": [
+				0.279,
+				2.432,
+				-9.396
+			],
+			"scale": [
+				0.613,
+				0.613,
+				0.613
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				-90.0
+			],
+			"translation": [
+				0.9,
+				-1.3,
+				-5.029
+			],
+			"scale": [
+				0.95,
+				0.95,
+				0.95
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				117.799,
+				0.567,
+				152.233
+			],
+			"translation": [
+				0.279,
+				2.432,
+				-9.396
+			],
+			"scale": [
+				0.613,
+				0.613,
+				0.613
+			]
+		}
+	}
+}
