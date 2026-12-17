@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/nether_brick_leggings",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 3217436
+      }
+    ]
+  }
+}

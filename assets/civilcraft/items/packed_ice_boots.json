@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/packed_ice_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 9484285
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/spinecoat_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 5220154
+      }
+    ]
+  }
+}

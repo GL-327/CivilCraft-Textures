@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/as_specified",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15331055
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/diorite_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13487567
+      }
+    ]
+  }
+}

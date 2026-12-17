@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/ossuary_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13616291
+      }
+    ]
+  }
+}

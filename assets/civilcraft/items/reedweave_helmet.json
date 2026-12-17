@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/reedweave",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13482082
+      }
+    ]
+  }
+}

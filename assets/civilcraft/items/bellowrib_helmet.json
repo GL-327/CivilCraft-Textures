@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/bellowrib",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15899316
+      }
+    ]
+  }
+}

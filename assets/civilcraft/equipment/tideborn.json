@@ -1,0 +1,22 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:tideborn"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:tideborn"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:chainmail",
+        "dyeable": {
+          "color_when_undyed": 16777215
+        }
+      }
+    ]
+  }
+}

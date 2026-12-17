@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/ashcast_helmet",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 9077884
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/mire_scepter",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 7061306
+      }
+    ]
+  }
+}

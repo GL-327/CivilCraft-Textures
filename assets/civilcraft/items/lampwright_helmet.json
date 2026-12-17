@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/lampwright_helmet",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 12159566
+      }
+    ]
+  }
+}

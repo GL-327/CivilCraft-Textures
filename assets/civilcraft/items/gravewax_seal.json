@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/gravewax_seal",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 5982778
+      }
+    ]
+  }
+}

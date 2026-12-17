@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/redstone_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 12656136
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/nullweave",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 1969971
+      }
+    ]
+  }
+}

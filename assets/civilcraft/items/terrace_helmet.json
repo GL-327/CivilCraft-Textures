@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/terrace",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13150320
+      }
+    ]
+  }
+}

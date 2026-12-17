@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/pale_oak_leggings",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15656676
+      }
+    ]
+  }
+}

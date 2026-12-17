@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/magmaweave_rod",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16727296
+      }
+    ]
+  }
+}

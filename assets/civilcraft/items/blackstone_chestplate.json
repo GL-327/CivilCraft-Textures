@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/blackstone_chestplate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 2959404
+      }
+    ]
+  }
+}

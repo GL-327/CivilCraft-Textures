@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/granite_chestplate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 10447961
+      }
+    ]
+  }
+}

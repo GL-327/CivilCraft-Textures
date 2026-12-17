@@ -1,0 +1,22 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:stormwing"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:stormwing"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:diamond",
+        "dyeable": {
+          "color_when_undyed": 16777215
+        }
+      }
+    ]
+  }
+}

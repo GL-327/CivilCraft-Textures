@@ -1,0 +1,22 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:drius_helm"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:drius_helm"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:iron",
+        "dyeable": {
+          "color_when_undyed": 16777215
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/warplate_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 14789679
+      }
+    ]
+  }
+}

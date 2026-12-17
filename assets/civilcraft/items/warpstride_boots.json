@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/warpstride_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 2793618
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/honey_leggings",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16301377
+      }
+    ]
+  }
+}

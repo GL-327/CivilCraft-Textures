@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/galecrest_plume",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13628415
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/sea_lantern_chestplate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 14017756
+      }
+    ]
+  }
+}

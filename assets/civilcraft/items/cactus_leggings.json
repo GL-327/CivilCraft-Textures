@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/cactus_leggings",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 6065201
+      }
+    ]
+  }
+}

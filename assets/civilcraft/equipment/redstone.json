@@ -1,0 +1,25 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:redstone"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:redstone"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:leather",
+        "dyeable": {
+          "color_when_undyed": 10511680
+        }
+      },
+      {
+        "texture": "minecraft:leather_overlay"
+      }
+    ]
+  }
+}

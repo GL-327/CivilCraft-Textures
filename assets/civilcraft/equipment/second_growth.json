@@ -1,0 +1,30 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:second_growth"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:second_growth"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:leather",
+        "dyeable": {
+          "color_when_undyed": 10511680
+        }
+      },
+      {
+        "texture": "minecraft:leather_overlay"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "civilcraft:second_growth"
+      }
+    ]
+  }
+}

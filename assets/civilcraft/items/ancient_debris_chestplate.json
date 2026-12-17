@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/ancient_debris_chestplate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 6439226
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/emberline_rod",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16742938
+      }
+    ]
+  }
+}

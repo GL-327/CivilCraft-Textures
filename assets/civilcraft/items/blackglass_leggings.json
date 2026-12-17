@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/blackglass_leggings",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 3418193
+      }
+    ]
+  }
+}

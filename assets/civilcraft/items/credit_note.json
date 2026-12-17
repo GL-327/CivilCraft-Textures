@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/credit_note",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15261888
+      }
+    ]
+  }
+}

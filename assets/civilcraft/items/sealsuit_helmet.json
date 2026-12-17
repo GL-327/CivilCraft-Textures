@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/sealsuit",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15238172
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/tiled_coat",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 5923952
+      }
+    ]
+  }
+}

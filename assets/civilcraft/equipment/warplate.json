@@ -1,0 +1,22 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:warplate"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:warplate"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:gold",
+        "dyeable": {
+          "color_when_undyed": 16777215
+        }
+      }
+    ]
+  }
+}

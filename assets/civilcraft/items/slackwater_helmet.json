@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/slackwater",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15251488
+      }
+    ]
+  }
+}

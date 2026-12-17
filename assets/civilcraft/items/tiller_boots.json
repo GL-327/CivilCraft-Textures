@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/tiller_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15063481
+      }
+    ]
+  }
+}

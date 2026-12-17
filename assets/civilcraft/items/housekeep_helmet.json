@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/housekeep",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 2763830
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/salvager",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 9272150
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/null_astrolabe",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 4856442
+      }
+    ]
+  }
+}

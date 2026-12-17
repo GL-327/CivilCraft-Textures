@@ -1,0 +1,22 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:echoplate"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:echoplate"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:netherite",
+        "dyeable": {
+          "color_when_undyed": 16777215
+        }
+      }
+    ]
+  }
+}

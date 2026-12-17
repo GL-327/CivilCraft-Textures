@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/broodsilk",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 3877455
+      }
+    ]
+  }
+}

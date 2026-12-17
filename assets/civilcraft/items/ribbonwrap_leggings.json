@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/ribbonwrap_leggings",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 14968988
+      }
+    ]
+  }
+}

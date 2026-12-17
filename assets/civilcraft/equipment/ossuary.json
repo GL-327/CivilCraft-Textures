@@ -1,0 +1,22 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:ossuary"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:ossuary"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:chainmail",
+        "dyeable": {
+          "color_when_undyed": 16777215
+        }
+      }
+    ]
+  }
+}

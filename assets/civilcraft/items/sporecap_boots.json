@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/sporecap_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13286817
+      }
+    ]
+  }
+}

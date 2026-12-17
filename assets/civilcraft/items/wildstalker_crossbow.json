@@ -1,0 +1,22 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:charge_type",
+    "cases": [
+      {
+        "when": [
+          "arrow",
+          "rocket"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "civilcraft:item/wildstalker_crossbow_charged"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "civilcraft:item/wildstalker_crossbow"
+    }
+  }
+}

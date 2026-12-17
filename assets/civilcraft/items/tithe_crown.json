@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/tithe_crown",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15906565
+      }
+    ]
+  }
+}

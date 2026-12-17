@@ -1,0 +1,19 @@
+
+  +-----------+
+  |           |
+  |   #   #   |
+  |           |
+  |   #   #   |
+  |    ###    |
+  |           |
+  |           |
+  +-----------+
+
+Generated with Polymer 0.19.0
+
+Vanilla assets by Mojang Studios
+
+Contains assets from mods: 
+ - CivilCraft Reimagined (civilcraft) / License: All-Rights-Reserved
+
+See licenses folder for more information!

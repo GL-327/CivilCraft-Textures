@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/crewseal_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 14113815
+      }
+    ]
+  }
+}

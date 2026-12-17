@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/leafwrap",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 5020212
+      }
+    ]
+  }
+}

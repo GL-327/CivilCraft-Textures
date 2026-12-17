@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/belayer",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13215339
+      }
+    ]
+  }
+}

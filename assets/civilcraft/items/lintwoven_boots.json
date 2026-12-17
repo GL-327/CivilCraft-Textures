@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/lintwoven_boots",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 8880033
+      }
+    ]
+  }
+}

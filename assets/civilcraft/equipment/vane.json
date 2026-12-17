@@ -1,0 +1,27 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:vane"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:vane"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:iron",
+        "dyeable": {
+          "color_when_undyed": 16777215
+        }
+      }
+    ],
+    "wings": [
+      {
+        "texture": "civilcraft:vane"
+      }
+    ]
+  }
+}

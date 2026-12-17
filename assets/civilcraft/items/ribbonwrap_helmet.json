@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/ribbonwrap_helmet",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15895730
+      }
+    ]
+  }
+}

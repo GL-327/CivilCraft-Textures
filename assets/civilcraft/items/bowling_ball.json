@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/bowling_ball",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 1776430
+      }
+    ]
+  }
+}

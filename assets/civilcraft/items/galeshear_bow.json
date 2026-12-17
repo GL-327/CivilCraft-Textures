@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/galeshear_bow",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13628415
+      }
+    ]
+  }
+}

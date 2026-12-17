@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/dark_prismarine_chestplate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 3760721
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/ironbark_leggings",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 8752797
+      }
+    ]
+  }
+}

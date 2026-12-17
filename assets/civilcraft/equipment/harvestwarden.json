@@ -1,0 +1,22 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:harvestwarden"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:harvestwarden"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:gold",
+        "dyeable": {
+          "color_when_undyed": 16777215
+        }
+      }
+    ]
+  }
+}

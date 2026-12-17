@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/armor_icon/scanfault_leggings",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 7308986
+      }
+    ]
+  }
+}
