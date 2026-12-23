@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/other_window_pane",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 12577279
+      }
+    ]
+  }
+}

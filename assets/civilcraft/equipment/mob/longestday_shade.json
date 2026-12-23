@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:mob/longestday_shade"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:mob/longestday_shade"
+      }
+    ]
+  }
+}

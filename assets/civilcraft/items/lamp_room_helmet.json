@@ -1,12 +1,31 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "civilcraft:item/lamp_room_helmet",
-    "tints": [
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
       {
-        "type": "minecraft:constant",
-        "value": 15723485
+        "when": [
+          "firstperson_righthand",
+          "firstperson_lefthand",
+          "thirdperson_righthand",
+          "thirdperson_lefthand",
+          "head"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "civilcraft:item/lamp_room_helmet",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 15723485
+            }
+          ]
+        }
       }
-    ]
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "civilcraft:item/icon/lamp_room_helmet"
+    }
   }
 }

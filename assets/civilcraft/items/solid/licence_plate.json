@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/licence_plate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 14275248
+      }
+    ]
+  }
+}

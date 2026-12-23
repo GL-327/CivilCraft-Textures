@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/kilnware",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 12017978
+      }
+    ]
+  }
+}

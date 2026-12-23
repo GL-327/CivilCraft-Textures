@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/phase_prism",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 10251263
+      }
+    ]
+  }
+}

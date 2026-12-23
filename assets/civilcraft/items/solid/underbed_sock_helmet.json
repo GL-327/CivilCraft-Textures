@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/underbed_sock",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 5930626
+      }
+    ]
+  }
+}

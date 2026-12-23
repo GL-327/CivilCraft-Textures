@@ -1,12 +1,31 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "civilcraft:item/wrongpelt_helmet",
-    "tints": [
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
       {
-        "type": "minecraft:constant",
-        "value": 12157514
+        "when": [
+          "firstperson_righthand",
+          "firstperson_lefthand",
+          "thirdperson_righthand",
+          "thirdperson_lefthand",
+          "head"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "civilcraft:item/wrongpelt_helmet",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 12157514
+            }
+          ]
+        }
       }
-    ]
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "civilcraft:item/icon/wrongpelt_helmet"
+    }
   }
 }

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/wildstalker",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 7032618
+      }
+    ]
+  }
+}

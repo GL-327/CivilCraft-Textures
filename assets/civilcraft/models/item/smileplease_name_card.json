@@ -1,0 +1,138 @@
+{
+	"textures": {
+		"t0": "civilcraft:item/mat/cf04_gilt",
+		"t1": "civilcraft:item/mat/cf04_paper",
+		"t2": "civilcraft:item/mat/cf04_dark",
+		"t3": "civilcraft:item/mat/cf04_red",
+		"particle": "civilcraft:item/mat/cf04_gilt"
+	},
+	"elements": [
+		{"from": [3, 1, 7.2], "to": [13, 14, 8.6], "faces": {"north": {"uv": [0.0, 0.0, 10.0, 13.0], "texture": "#t0"}, "south": {"uv": [0.0, 0.0, 10.0, 13.0], "texture": "#t0"}, "east": {"uv": [7.3, 0.0, 8.7, 13.0], "texture": "#t0"}, "west": {"uv": [7.3, 0.0, 8.7, 13.0], "texture": "#t0"}, "up": {"uv": [0.0, 7.3, 10.0, 8.7], "texture": "#t0"}, "down": {"uv": [0.0, 7.3, 10.0, 8.7], "texture": "#t0"}}},
+		{"from": [3.6, 1.6, 6.9], "to": [12.4, 13.4, 7.4], "faces": {"north": {"uv": [0.0, 0.0, 8.8, 11.8], "texture": "#t1"}, "south": {"uv": [0.0, 0.0, 8.8, 11.8], "texture": "#t1"}, "east": {"uv": [7.75, 0.0, 8.25, 11.8], "texture": "#t1"}, "west": {"uv": [7.75, 0.0, 8.25, 11.8], "texture": "#t1"}, "up": {"uv": [0.0, 7.75, 8.8, 8.25], "texture": "#t1"}, "down": {"uv": [0.0, 7.75, 8.8, 8.25], "texture": "#t1"}}},
+		{"from": [5, 10, 6.8], "to": [11, 10.8, 7.1], "faces": {"north": {"uv": [0.0, 7.6, 6.0, 8.4], "texture": "#t2"}, "south": {"uv": [0.0, 7.6, 6.0, 8.4], "texture": "#t2"}, "east": {"uv": [7.85, 7.6, 8.15, 8.4], "texture": "#t2"}, "west": {"uv": [7.85, 7.6, 8.15, 8.4], "texture": "#t2"}, "up": {"uv": [0.0, 7.85, 6.0, 8.15], "texture": "#t2"}, "down": {"uv": [0.0, 7.85, 6.0, 8.15], "texture": "#t2"}}},
+		{"from": [5, 8, 6.8], "to": [9.5, 8.8, 7.1], "faces": {"north": {"uv": [0.0, 7.6, 4.5, 8.4], "texture": "#t2"}, "south": {"uv": [0.0, 7.6, 4.5, 8.4], "texture": "#t2"}, "east": {"uv": [7.85, 7.6, 8.15, 8.4], "texture": "#t2"}, "west": {"uv": [7.85, 7.6, 8.15, 8.4], "texture": "#t2"}, "up": {"uv": [0.0, 7.85, 4.5, 8.15], "texture": "#t2"}, "down": {"uv": [0.0, 7.85, 4.5, 8.15], "texture": "#t2"}}},
+		{"from": [5, 6, 6.8], "to": [10, 6.8, 7.1], "faces": {"north": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t2"}, "south": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t2"}, "east": {"uv": [7.85, 7.6, 8.15, 8.4], "texture": "#t2"}, "west": {"uv": [7.85, 7.6, 8.15, 8.4], "texture": "#t2"}, "up": {"uv": [0.0, 7.85, 5.0, 8.15], "texture": "#t2"}, "down": {"uv": [0.0, 7.85, 5.0, 8.15], "texture": "#t2"}}},
+		{"from": [4.2, 2.2, 6.8], "to": [6, 4, 7.1], "faces": {"north": {"uv": [7.1, 7.1, 8.9, 8.9], "texture": "#t3"}, "south": {"uv": [7.1, 7.1, 8.9, 8.9], "texture": "#t3"}, "east": {"uv": [7.85, 7.1, 8.15, 8.9], "texture": "#t3"}, "west": {"uv": [7.85, 7.1, 8.15, 8.9], "texture": "#t3"}, "up": {"uv": [7.1, 7.85, 8.9, 8.15], "texture": "#t3"}, "down": {"uv": [7.1, 7.85, 8.9, 8.15], "texture": "#t3"}}}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				75.0,
+				45.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				2.5,
+				0.0
+			],
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				75.0,
+				315.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				2.5,
+				0.0
+			],
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				-10.0,
+				-25.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				1.6,
+				-1.0
+			],
+			"scale": [
+				0.35,
+				0.35,
+				0.35
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				-10.0,
+				-25.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				1.6,
+				-1.0
+			],
+			"scale": [
+				0.35,
+				0.35,
+				0.35
+			]
+		},
+		"gui": {
+			"rotation": [
+				30.0,
+				225.0,
+				0.0
+			],
+			"translation": [
+				-0.069,
+				0.46,
+				0.0
+			],
+			"scale": [
+				0.981,
+				0.981,
+				0.981
+			]
+		},
+		"ground": {
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				3.0,
+				0.0
+			],
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			]
+		},
+		"fixed": {
+			"rotation": [
+				0.0,
+				180.0,
+				0.0
+			],
+			"translation": [
+				-0.0,
+				0.538,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		}
+	}
+}

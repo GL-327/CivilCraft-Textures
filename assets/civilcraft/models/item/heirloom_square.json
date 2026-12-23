@@ -1,0 +1,139 @@
+{
+	"textures": {
+		"t0": "civilcraft:item/mat/ca09_cream",
+		"t1": "civilcraft:item/mat/ca09_red",
+		"t2": "civilcraft:item/mat/ca09_teal",
+		"t3": "civilcraft:item/mat/ca09_mustard",
+		"t4": "civilcraft:item/mat/ca09_glow",
+		"particle": "civilcraft:item/mat/ca09_cream"
+	},
+	"elements": [
+		{"from": [2, 1, 2], "to": [14, 2.4, 14], "faces": {"north": {"uv": [0.0, 7.3, 12.0, 8.7], "texture": "#t0"}, "south": {"uv": [0.0, 7.3, 12.0, 8.7], "texture": "#t0"}, "east": {"uv": [0.0, 7.3, 12.0, 8.7], "texture": "#t0"}, "west": {"uv": [0.0, 7.3, 12.0, 8.7], "texture": "#t0"}, "up": {"uv": [0.0, 0.0, 12.0, 12.0], "texture": "#t0"}, "down": {"uv": [0.0, 0.0, 12.0, 12.0], "texture": "#t0"}}},
+		{"from": [3, 2.4, 3], "to": [8, 3.2, 8], "faces": {"north": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t1"}, "south": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t1"}, "east": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t1"}, "west": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t1"}, "up": {"uv": [0.0, 0.0, 5.0, 5.0], "texture": "#t1"}, "down": {"uv": [0.0, 0.0, 5.0, 5.0], "texture": "#t1"}}},
+		{"from": [8, 2.4, 3], "to": [13, 3.2, 8], "faces": {"north": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t2"}, "south": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t2"}, "east": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t2"}, "west": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t2"}, "up": {"uv": [0.0, 0.0, 5.0, 5.0], "texture": "#t2"}, "down": {"uv": [0.0, 0.0, 5.0, 5.0], "texture": "#t2"}}},
+		{"from": [3, 2.4, 8], "to": [8, 3.2, 13], "faces": {"north": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t3"}, "south": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t3"}, "east": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t3"}, "west": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t3"}, "up": {"uv": [0.0, 0.0, 5.0, 5.0], "texture": "#t3"}, "down": {"uv": [0.0, 0.0, 5.0, 5.0], "texture": "#t3"}}},
+		{"from": [8, 2.4, 8], "to": [13, 3.2, 13], "faces": {"north": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t1"}, "south": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t1"}, "east": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t1"}, "west": {"uv": [0.0, 7.6, 5.0, 8.4], "texture": "#t1"}, "up": {"uv": [0.0, 0.0, 5.0, 5.0], "texture": "#t1"}, "down": {"uv": [0.0, 0.0, 5.0, 5.0], "texture": "#t1"}}},
+		{"from": [7.2, 3.2, 7.2], "to": [8.8, 3.8, 8.8], "light_emission": 15, "faces": {"north": {"uv": [7.2, 7.7, 8.8, 8.3], "texture": "#t4"}, "south": {"uv": [7.2, 7.7, 8.8, 8.3], "texture": "#t4"}, "east": {"uv": [7.2, 7.7, 8.8, 8.3], "texture": "#t4"}, "west": {"uv": [7.2, 7.7, 8.8, 8.3], "texture": "#t4"}, "up": {"uv": [7.2, 7.2, 8.8, 8.8], "texture": "#t4"}, "down": {"uv": [7.2, 7.2, 8.8, 8.8], "texture": "#t4"}}}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				75.0,
+				45.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				2.5,
+				0.0
+			],
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				75.0,
+				315.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				2.5,
+				0.0
+			],
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				0.0,
+				45.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				1.0,
+				-1.0
+			],
+			"scale": [
+				0.35,
+				0.35,
+				0.35
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				0.0,
+				315.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				1.0,
+				-1.0
+			],
+			"scale": [
+				0.35,
+				0.35,
+				0.35
+			]
+		},
+		"gui": {
+			"rotation": [
+				30.0,
+				225.0,
+				0.0
+			],
+			"translation": [
+				-0.0,
+				4.822,
+				0.0
+			],
+			"scale": [
+				0.884,
+				0.884,
+				0.884
+			]
+		},
+		"ground": {
+			"rotation": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"translation": [
+				0.0,
+				3.0,
+				0.0
+			],
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			]
+		},
+		"fixed": {
+			"rotation": [
+				0.0,
+				180.0,
+				0.0
+			],
+			"translation": [
+				-0.0,
+				6.533,
+				0.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			]
+		}
+	}
+}

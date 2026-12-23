@@ -1,0 +1,25 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:drip_bell"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:drip_bell"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:leather",
+        "dyeable": {
+          "color_when_undyed": 10511680
+        }
+      },
+      {
+        "texture": "minecraft:leather_overlay"
+      }
+    ]
+  }
+}

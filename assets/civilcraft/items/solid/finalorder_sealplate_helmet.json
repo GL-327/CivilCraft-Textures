@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/finalorder_sealplate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15251488
+      }
+    ]
+  }
+}

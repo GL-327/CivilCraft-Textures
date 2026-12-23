@@ -1,0 +1,1 @@
+{"textures":{"0":"civilcraft:item/flight/far_dune_0","particle":"civilcraft:item/flight/far_dune_0"},"elements":[{"from":[8,8,8],"to":[24,24,8],"faces":{"south":{"uv":[0,0,16,16],"texture":"#0"},"north":{"uv":[16,0,0,16],"texture":"#0"}},"shade_direction_override":"up"}],"display":{"fixed":{"rotation":[0,180,0]}}}

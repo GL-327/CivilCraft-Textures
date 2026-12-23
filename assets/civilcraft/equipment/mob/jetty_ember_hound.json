@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "wolf_body": [
+      {
+        "texture": "civilcraft:mob/jetty_ember_hound"
+      }
+    ]
+  }
+}

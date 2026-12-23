@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/wrongpelt_helmet",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 12157514
+      }
+    ]
+  }
+}

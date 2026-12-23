@@ -1,0 +1,73 @@
+{
+	"parent": "civilcraft:item/lamplit_bullseye_bow",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				0.0
+			],
+			"translation": [
+				0.9,
+				-1.3,
+				4.06
+			],
+			"scale": [
+				0.742,
+				0.742,
+				0.742
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				26.472,
+				-53.318,
+				-0.823
+			],
+			"translation": [
+				5.055,
+				-1.806,
+				-4.075
+			],
+			"scale": [
+				0.55,
+				0.55,
+				0.55
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				-0.0
+			],
+			"translation": [
+				0.9,
+				-1.3,
+				4.06
+			],
+			"scale": [
+				0.742,
+				0.742,
+				0.742
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				-153.528,
+				53.318,
+				-179.177
+			],
+			"translation": [
+				5.055,
+				-1.806,
+				-4.075
+			],
+			"scale": [
+				0.55,
+				0.55,
+				0.55
+			]
+		}
+	}
+}

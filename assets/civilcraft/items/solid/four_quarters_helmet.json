@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/four_quarters",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13144128
+      }
+    ]
+  }
+}

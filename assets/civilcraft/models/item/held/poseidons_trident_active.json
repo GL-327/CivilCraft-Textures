@@ -1,0 +1,73 @@
+{
+	"parent": "civilcraft:item/poseidons_trident",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				90.0
+			],
+			"translation": [
+				0.9,
+				-1.3,
+				7.171
+			],
+			"scale": [
+				0.7,
+				0.7,
+				0.7
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				-60.2,
+				-0.102,
+				24.815
+			],
+			"translation": [
+				5.819,
+				-1.651,
+				-6.636
+			],
+			"scale": [
+				0.522,
+				0.522,
+				0.522
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				-90.0
+			],
+			"translation": [
+				0.9,
+				-1.3,
+				7.171
+			],
+			"scale": [
+				0.7,
+				0.7,
+				0.7
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				119.8,
+				0.102,
+				155.185
+			],
+			"translation": [
+				5.819,
+				-1.651,
+				-6.636
+			],
+			"scale": [
+				0.522,
+				0.522,
+				0.522
+			]
+		}
+	}
+}

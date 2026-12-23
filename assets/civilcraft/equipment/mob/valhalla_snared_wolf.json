@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "wolf_body": [
+      {
+        "texture": "civilcraft:mob/valhalla_snared_wolf"
+      }
+    ]
+  }
+}

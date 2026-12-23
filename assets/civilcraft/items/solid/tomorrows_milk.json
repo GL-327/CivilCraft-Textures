@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/tomorrows_milk",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16052712
+      }
+    ]
+  }
+}

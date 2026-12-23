@@ -1,0 +1,73 @@
+{
+	"parent": "civilcraft:item/lead_line",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				0.0,
+				-90.0,
+				0.0
+			],
+			"translation": [
+				0.9,
+				-1.3,
+				4.668
+			],
+			"scale": [
+				0.868,
+				0.868,
+				0.868
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				26.472,
+				-53.318,
+				-0.823
+			],
+			"translation": [
+				5.246,
+				-1.924,
+				-3.848
+			],
+			"scale": [
+				0.617,
+				0.617,
+				0.617
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				0.0,
+				90.0,
+				-0.0
+			],
+			"translation": [
+				0.9,
+				-1.3,
+				4.668
+			],
+			"scale": [
+				0.868,
+				0.868,
+				0.868
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				-153.528,
+				53.318,
+				-179.177
+			],
+			"translation": [
+				5.246,
+				-1.924,
+				-3.848
+			],
+			"scale": [
+				0.617,
+				0.617,
+				0.617
+			]
+		}
+	}
+}

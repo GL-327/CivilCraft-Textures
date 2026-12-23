@@ -1,0 +1,284 @@
+{
+ "textures": {
+  "0": "civilcraft:item/fx/ring_wave_1_rim",
+  "1": "civilcraft:item/fx/ring_wave_1",
+  "2": "civilcraft:item/fx/ring_wave_1_core",
+  "particle": "civilcraft:item/fx/ring_wave_1"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    16,
+    8
+   ],
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    }
+   },
+   "rotation": {
+    "angle": 45.1,
+    "axis": "x",
+    "origin": [
+     8,
+     8,
+     8
+    ]
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    16,
+    8
+   ],
+   "shade": false,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    }
+   },
+   "rotation": {
+    "angle": 44.9,
+    "axis": "x",
+    "origin": [
+     8,
+     8,
+     8
+    ]
+   }
+  },
+  {
+   "from": [
+    0.0,
+    0.0,
+    7.95
+   ],
+   "to": [
+    16.0,
+    16.0,
+    7.95
+   ],
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#1",
+     "tintindex": 1
+    }
+   },
+   "rotation": {
+    "angle": 45.1,
+    "axis": "x",
+    "origin": [
+     8,
+     8,
+     8
+    ]
+   }
+  },
+  {
+   "from": [
+    0.0,
+    0.0,
+    8.05
+   ],
+   "to": [
+    16.0,
+    16.0,
+    8.05
+   ],
+   "shade": false,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#1",
+     "tintindex": 1
+    }
+   },
+   "rotation": {
+    "angle": 44.9,
+    "axis": "x",
+    "origin": [
+     8,
+     8,
+     8
+    ]
+   }
+  },
+  {
+   "from": [
+    0.0,
+    0.0,
+    7.9
+   ],
+   "to": [
+    16.0,
+    16.0,
+    7.9
+   ],
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#2",
+     "tintindex": 2
+    }
+   },
+   "rotation": {
+    "angle": 45.1,
+    "axis": "x",
+    "origin": [
+     8,
+     8,
+     8
+    ]
+   }
+  },
+  {
+   "from": [
+    0.0,
+    0.0,
+    8.1
+   ],
+   "to": [
+    16.0,
+    16.0,
+    8.1
+   ],
+   "shade": false,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#2",
+     "tintindex": 2
+    }
+   },
+   "rotation": {
+    "angle": 44.9,
+    "axis": "x",
+    "origin": [
+     8,
+     8,
+     8
+    ]
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "rotation": [
+    45,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "none": {
+   "rotation": [
+    45,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "ground": {
+   "rotation": [
+    45,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "head": {
+   "rotation": [
+    45,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

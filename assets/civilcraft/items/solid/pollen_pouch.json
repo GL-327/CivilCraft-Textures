@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/pollen_pouch",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15254855
+      }
+    ]
+  }
+}

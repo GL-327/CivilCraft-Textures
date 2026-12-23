@@ -1,0 +1,33 @@
+{
+ "textures": {
+  "0": "civilcraft:item/door/copy_c11",
+  "particle": "civilcraft:item/door/copy_c11"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    8
+   ],
+   "to": [
+    16,
+    16,
+    8
+   ],
+   "shade": false,
+   "faces": {
+    "south": {
+     "uv": [
+      0.28125,
+      0.1875,
+      15.71875,
+      10.47917
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    }
+   }
+  }
+ ]
+}

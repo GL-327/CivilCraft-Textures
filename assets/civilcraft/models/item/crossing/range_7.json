@@ -1,0 +1,1 @@
+{"textures":{"0":"civilcraft:item/crossing/range","particle":"civilcraft:item/crossing/range"},"elements":[{"from":[8,8,8],"to":[24,24,8],"faces":{"south":{"uv":[7.0,0,8.0,16],"texture":"#0"},"north":{"uv":[8.0,0,7.0,16],"texture":"#0"}},"rotation":{"origin":[8,8,8],"axis":"x","angle":-60}}],"display":{"fixed":{"rotation":[0,180,0]}}}

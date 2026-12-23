@@ -1,0 +1,1 @@
+{"textures":{"0":"civilcraft:item/crossing/wall_0","particle":"civilcraft:item/crossing/wall_0"},"elements":[{"from":[8,8,8],"to":[24,24,8],"faces":{"south":{"uv":[6.74038,4.83333,7.41346,6.95833],"texture":"#0"},"north":{"uv":[7.41346,4.83333,6.74038,6.95833],"texture":"#0"}},"rotation":{"origin":[8,8,8],"axis":"x","angle":-60}}],"display":{"fixed":{"rotation":[0,180,0]}}}

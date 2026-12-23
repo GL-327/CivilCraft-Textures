@@ -1,9 +1,27 @@
 {
+	"abyssal_longbow": {
+		"active": "civilcraft:item/held/abyssal_longbow_active",
+		"idle": "civilcraft:item/abyssal_longbow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"abyssal_trident_spear": {
 		"idle": "civilcraft:item/abyssal_trident_spear",
 		"motion": "polearm",
 		"swing": "stab",
 		"ticks": 12
+	},
+	"aeolian_bow": {
+		"active": "civilcraft:item/held/aeolian_bow_active",
+		"idle": "civilcraft:item/aeolian_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"alarm_pike": {
 		"idle": "civilcraft:item/alarm_pike",
@@ -71,6 +89,42 @@
 		"swing": "whack",
 		"ticks": 14
 	},
+	"antenna_bow": {
+		"active": "civilcraft:item/held/antenna_bow_active",
+		"idle": "civilcraft:item/antenna_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"aperture_bow": {
+		"active": "civilcraft:item/held/aperture_bow_active",
+		"idle": "civilcraft:item/aperture_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"apogee_bow": {
+		"active": "civilcraft:item/held/apogee_bow_active",
+		"idle": "civilcraft:item/apogee_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"ashwood_bow": {
+		"active": "civilcraft:item/held/ashwood_bow_active",
+		"idle": "civilcraft:item/ashwood_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"backsight": {
 		"idle": "civilcraft:item/backsight",
 		"motion": "polearm",
@@ -125,6 +179,12 @@
 		"swing": "stab",
 		"ticks": 8
 	},
+	"bellows_mace": {
+		"idle": "civilcraft:item/bellows_mace",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
 	"bellows_maul": {
 		"idle": "civilcraft:item/bellows_maul",
 		"motion": "hammer",
@@ -148,6 +208,12 @@
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
+	},
+	"billhook": {
+		"idle": "civilcraft:item/billhook",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
 	},
 	"black_marker": {
 		"idle": "civilcraft:item/black_marker",
@@ -191,6 +257,18 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"boathook": {
+		"idle": "civilcraft:item/boathook",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"bobbin_staff": {
+		"idle": "civilcraft:item/bobbin_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"bollard_maul": {
 		"idle": "civilcraft:item/bollard_maul",
 		"motion": "hammer",
@@ -221,6 +299,30 @@
 		"swing": "stab",
 		"ticks": 5
 	},
+	"bowknot_bow": {
+		"active": "civilcraft:item/held/bowknot_bow_active",
+		"idle": "civilcraft:item/bowknot_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"bramble_bow": {
+		"active": "civilcraft:item/held/bramble_bow_active",
+		"idle": "civilcraft:item/bramble_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"bread_knife": {
+		"idle": "civilcraft:item/bread_knife",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
 	"breathing_reed": {
 		"idle": "civilcraft:item/breathing_reed",
 		"motion": "dagger",
@@ -232,6 +334,12 @@
 		"motion": "dagger",
 		"swing": "stab",
 		"ticks": 5
+	},
+	"bucket_mace": {
+		"idle": "civilcraft:item/bucket_mace",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
 	},
 	"burn_in_maul": {
 		"idle": "civilcraft:item/burn_in_maul",
@@ -250,6 +358,12 @@
 		"motion": "axe",
 		"swing": "whack",
 		"ticks": 9
+	},
+	"cairn_mace": {
+		"idle": "civilcraft:item/cairn_mace",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
 	},
 	"calcite_axe": {
 		"idle": "civilcraft:item/calcite_axe",
@@ -274,6 +388,30 @@
 		"motion": "polearm",
 		"swing": "stab",
 		"ticks": 12
+	},
+	"casement_blade": {
+		"idle": "civilcraft:item/casement_blade",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"catseye_bow": {
+		"active": "civilcraft:item/held/catseye_bow_active",
+		"idle": "civilcraft:item/catseye_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"chalk_bow": {
+		"active": "civilcraft:item/held/chalk_bow_active",
+		"idle": "civilcraft:item/chalk_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"cherry_axe": {
 		"idle": "civilcraft:item/cherry_axe",
@@ -329,11 +467,83 @@
 		"swing": "whack",
 		"ticks": 9
 	},
+	"clicker_pointer": {
+		"idle": "civilcraft:item/clicker_pointer",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"clicker_punch": {
+		"idle": "civilcraft:item/clicker_punch",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"clicker_scythe": {
+		"idle": "civilcraft:item/clicker_scythe",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"clicker_tally_rod": {
+		"idle": "civilcraft:item/clicker_tally_rod",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"clicker_zeroer": {
+		"idle": "civilcraft:item/clicker_zeroer",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"closedown_contrast_dial": {
+		"idle": "civilcraft:item/closedown_contrast_dial",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"closedown_mains_axe": {
+		"idle": "civilcraft:item/closedown_mains_axe",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"closedown_rabbit_ears": {
+		"idle": "civilcraft:item/closedown_rabbit_ears",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"closedown_raster_rake": {
+		"idle": "civilcraft:item/closedown_raster_rake",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"closedown_remote": {
+		"idle": "civilcraft:item/closedown_remote",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"closing_order": {
 		"idle": "civilcraft:item/closing_order",
 		"motion": "greatsword",
 		"swing": "whack",
 		"ticks": 10
+	},
+	"clothes_prop": {
+		"idle": "civilcraft:item/clothes_prop",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"club_hammer": {
+		"idle": "civilcraft:item/club_hammer",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
 	},
 	"coal_axe": {
 		"idle": "civilcraft:item/coal_axe",
@@ -353,11 +563,53 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"colosseum_criers_horn": {
+		"idle": "civilcraft:item/colosseum_criers_horn",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"colosseum_mast_pike": {
+		"idle": "civilcraft:item/colosseum_mast_pike",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"colosseum_rouletting_wheel": {
+		"idle": "civilcraft:item/colosseum_rouletting_wheel",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"colosseum_winch_maul": {
+		"idle": "civilcraft:item/colosseum_winch_maul",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"coolant_bow": {
+		"active": "civilcraft:item/held/coolant_bow_active",
+		"idle": "civilcraft:item/coolant_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"copper_axe": {
 		"idle": "civilcraft:item/copper_axe",
 		"motion": "axe",
 		"swing": "whack",
 		"ticks": 9
+	},
+	"copperline_bow": {
+		"active": "civilcraft:item/held/copperline_bow_active",
+		"idle": "civilcraft:item/copperline_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"core_lance": {
 		"active": "civilcraft:item/held/core_lance_active",
@@ -376,11 +628,26 @@
 		"swing": "none",
 		"ticks": 0
 	},
+	"counterbow": {
+		"active": "civilcraft:item/held/counterbow_active",
+		"idle": "civilcraft:item/counterbow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"counterweight": {
 		"idle": "civilcraft:item/counterweight",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
+	},
+	"craft_knife": {
+		"idle": "civilcraft:item/craft_knife",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
 	},
 	"crayon_lance": {
 		"idle": "civilcraft:item/crayon_lance",
@@ -400,6 +667,45 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"crosscut_mace": {
+		"idle": "civilcraft:item/crosscut_mace",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"crossing_goad": {
+		"idle": "civilcraft:item/crossing_goad",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"crossing_howdah_bow": {
+		"active": "civilcraft:item/held/crossing_howdah_bow_active",
+		"idle": "civilcraft:item/crossing_howdah_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"crossing_long_tusk": {
+		"idle": "civilcraft:item/crossing_long_tusk",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"crossing_switchback_staff": {
+		"idle": "civilcraft:item/crossing_switchback_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"crossing_tower_bell": {
+		"idle": "civilcraft:item/crossing_tower_bell",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
 	"crying_obsidian_axe": {
 		"idle": "civilcraft:item/crying_obsidian_axe",
 		"motion": "axe",
@@ -416,6 +722,21 @@
 		"idle": "civilcraft:item/cupping_glass",
 		"motion": "staff",
 		"swing": "stab",
+		"ticks": 8
+	},
+	"curtain_rail": {
+		"active": "civilcraft:item/held/curtain_rail_active",
+		"idle": "civilcraft:item/curtain_rail",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"cutting_shears": {
+		"idle": "civilcraft:item/cutting_shears",
+		"motion": "rapier",
+		"swing": "whack",
 		"ticks": 8
 	},
 	"damper_axe": {
@@ -436,8 +757,32 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"darning_spear": {
+		"idle": "civilcraft:item/darning_spear",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
 	"datum_pole": {
 		"idle": "civilcraft:item/datum_pole",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"dayb_fuller_mallet": {
+		"idle": "civilcraft:item/dayb_fuller_mallet",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"dayb_pilum": {
+		"idle": "civilcraft:item/dayb_pilum",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"dayb_standard": {
+		"idle": "civilcraft:item/dayb_standard",
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
@@ -460,17 +805,35 @@
 		"swing": "stab",
 		"ticks": 12
 	},
+	"desk_stapler": {
+		"idle": "civilcraft:item/desk_stapler",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
 	"dewfall": {
 		"idle": "civilcraft:item/dewfall",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
 	},
+	"dial_blade": {
+		"idle": "civilcraft:item/dial_blade",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
 	"diaphragm_maul": {
 		"idle": "civilcraft:item/diaphragm_maul",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
+	},
+	"dibber": {
+		"idle": "civilcraft:item/dibber",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
 	},
 	"diorite_axe": {
 		"idle": "civilcraft:item/diorite_axe",
@@ -508,6 +871,54 @@
 		"swing": "stab",
 		"ticks": 8
 	},
+	"drawthread_bow": {
+		"active": "civilcraft:item/held/drawthread_bow_active",
+		"idle": "civilcraft:item/drawthread_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"driftbow": {
+		"active": "civilcraft:item/held/driftbow_active",
+		"idle": "civilcraft:item/driftbow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"drip_dead_weight": {
+		"idle": "civilcraft:item/drip_dead_weight",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"drip_plumb": {
+		"idle": "civilcraft:item/drip_plumb",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"drip_skipstone": {
+		"idle": "civilcraft:item/drip_skipstone",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"drip_underside": {
+		"idle": "civilcraft:item/drip_underside",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"drip_wiper": {
+		"idle": "civilcraft:item/drip_wiper",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
 	"dripstone_point": {
 		"idle": "civilcraft:item/dripstone_point",
 		"motion": "dagger",
@@ -519,6 +930,12 @@
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
+	},
+	"ebb_anchor": {
+		"idle": "civilcraft:item/ebb_anchor",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
 	},
 	"echo_axe": {
 		"idle": "civilcraft:item/echo_axe",
@@ -580,11 +997,59 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"fallenoff_cotter_pin": {
+		"idle": "civilcraft:item/fallenoff_cotter_pin",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"fallenoff_flywheel_axe": {
+		"idle": "civilcraft:item/fallenoff_flywheel_axe",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"fallenoff_jack": {
+		"idle": "civilcraft:item/fallenoff_jack",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"fallenoff_plumb_line": {
+		"idle": "civilcraft:item/fallenoff_plumb_line",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"fallenoff_swarf_rake": {
+		"idle": "civilcraft:item/fallenoff_swarf_rake",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"fanfold_bow": {
+		"active": "civilcraft:item/held/fanfold_bow_active",
+		"idle": "civilcraft:item/fanfold_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"fanlight_staff": {
 		"idle": "civilcraft:item/fanlight_staff",
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
+	},
+	"farside_bow": {
+		"active": "civilcraft:item/held/farside_bow_active",
+		"idle": "civilcraft:item/farside_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"feeler_gauge": {
 		"idle": "civilcraft:item/feeler_gauge",
@@ -610,11 +1075,80 @@
 		"swing": "whack",
 		"ticks": 14
 	},
+	"finalorder_box_cutter": {
+		"idle": "civilcraft:item/finalorder_box_cutter",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"finalorder_fountain_nib": {
+		"idle": "civilcraft:item/finalorder_fountain_nib",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"finalorder_rubber_stamp": {
+		"idle": "civilcraft:item/finalorder_rubber_stamp",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"finalorder_tape_gun": {
+		"idle": "civilcraft:item/finalorder_tape_gun",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"fingerboard": {
+		"idle": "civilcraft:item/fingerboard",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
 	"first_light": {
 		"idle": "civilcraft:item/first_light",
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
+	},
+	"flare_bow": {
+		"active": "civilcraft:item/held/flare_bow_active",
+		"idle": "civilcraft:item/flare_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"flashbulb_boom_hook": {
+		"idle": "civilcraft:item/flashbulb_boom_hook",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"flashbulb_dark_slide": {
+		"idle": "civilcraft:item/flashbulb_dark_slide",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"flashbulb_flash_gun": {
+		"idle": "civilcraft:item/flashbulb_flash_gun",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"flashbulb_red_eye_pen": {
+		"idle": "civilcraft:item/flashbulb_red_eye_pen",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"flashbulb_tripod": {
+		"idle": "civilcraft:item/flashbulb_tripod",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
 	},
 	"flashgun": {
 		"active": "civilcraft:item/held/flashgun_active",
@@ -625,11 +1159,62 @@
 		"ticks": 6,
 		"use": "bow"
 	},
+	"flight_cup_staff": {
+		"idle": "civilcraft:item/flight_cup_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"flight_long_feather": {
+		"idle": "civilcraft:item/flight_long_feather",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"flight_one_blade": {
+		"idle": "civilcraft:item/flight_one_blade",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"flight_peg_mallet": {
+		"idle": "civilcraft:item/flight_peg_mallet",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"flight_rib_bow": {
+		"active": "civilcraft:item/held/flight_rib_bow_active",
+		"idle": "civilcraft:item/flight_rib_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"flint_knife": {
 		"idle": "civilcraft:item/flint_knife",
 		"motion": "dagger",
 		"swing": "stab",
 		"ticks": 5
+	},
+	"floe_bow": {
+		"active": "civilcraft:item/held/floe_bow_active",
+		"idle": "civilcraft:item/floe_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"fogged_bow": {
+		"active": "civilcraft:item/held/fogged_bow_active",
+		"idle": "civilcraft:item/fogged_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"forecast_rod": {
 		"idle": "civilcraft:item/forecast_rod",
@@ -649,6 +1234,21 @@
 		"swing": "stab",
 		"ticks": 5
 	},
+	"frostbite_bow": {
+		"active": "civilcraft:item/held/frostbite_bow_active",
+		"idle": "civilcraft:item/frostbite_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"furled_brolly": {
+		"idle": "civilcraft:item/furled_brolly",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
 	"gaff_cutlass": {
 		"idle": "civilcraft:item/gaff_cutlass",
 		"motion": "greatsword",
@@ -657,6 +1257,57 @@
 	},
 	"gale_staff": {
 		"idle": "civilcraft:item/gale_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"galeshear_bow": {
+		"active": "civilcraft:item/held/galeshear_bow_active",
+		"idle": "civilcraft:item/galeshear_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"gallery_bow": {
+		"active": "civilcraft:item/held/gallery_bow_active",
+		"idle": "civilcraft:item/gallery_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"gardens_batten_pole": {
+		"idle": "civilcraft:item/gardens_batten_pole",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"gardens_pruning_sabre": {
+		"idle": "civilcraft:item/gardens_pruning_sabre",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"gardens_sandbag": {
+		"idle": "civilcraft:item/gardens_sandbag",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"gardens_trellis_bow": {
+		"active": "civilcraft:item/held/gardens_trellis_bow_active",
+		"idle": "civilcraft:item/gardens_trellis_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"gardens_watering_can": {
+		"idle": "civilcraft:item/gardens_watering_can",
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
@@ -673,6 +1324,15 @@
 		"swing": "stab",
 		"ticks": 12
 	},
+	"ghost_aerial": {
+		"active": "civilcraft:item/held/ghost_aerial_active",
+		"idle": "civilcraft:item/ghost_aerial",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"ghost_tide_staff": {
 		"idle": "civilcraft:item/ghost_tide_staff",
 		"motion": "staff",
@@ -684,6 +1344,12 @@
 		"motion": "axe",
 		"swing": "whack",
 		"ticks": 9
+	},
+	"glass_cutter": {
+		"idle": "civilcraft:item/glass_cutter",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
 	},
 	"glaze_ladle": {
 		"idle": "civilcraft:item/glaze_ladle",
@@ -703,6 +1369,12 @@
 		"swing": "whack",
 		"ticks": 9
 	},
+	"going_going_gone": {
+		"idle": "civilcraft:item/going_going_gone",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
 	"gourd_pike": {
 		"idle": "civilcraft:item/gourd_pike",
 		"motion": "polearm",
@@ -721,11 +1393,47 @@
 		"swing": "whack",
 		"ticks": 9
 	},
+	"grapple_bow": {
+		"active": "civilcraft:item/held/grapple_bow_active",
+		"idle": "civilcraft:item/grapple_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"grate_bow": {
+		"active": "civilcraft:item/held/grate_bow_active",
+		"idle": "civilcraft:item/grate_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"grave_cleaver": {
 		"idle": "civilcraft:item/grave_cleaver",
 		"motion": "axe",
 		"swing": "whack",
 		"ticks": 9
+	},
+	"greenwood_bow": {
+		"active": "civilcraft:item/held/greenwood_bow_active",
+		"idle": "civilcraft:item/greenwood_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"grid_bow": {
+		"active": "civilcraft:item/held/grid_bow_active",
+		"idle": "civilcraft:item/grid_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"gunters_chain": {
 		"idle": "civilcraft:item/gunters_chain",
@@ -747,6 +1455,12 @@
 	},
 	"hail_maul": {
 		"idle": "civilcraft:item/hail_maul",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"handset_club": {
+		"idle": "civilcraft:item/handset_club",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
@@ -775,14 +1489,35 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"hedgerow_bow": {
+		"active": "civilcraft:item/held/hedgerow_bow_active",
+		"idle": "civilcraft:item/hedgerow_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"high_striker": {
 		"idle": "civilcraft:item/high_striker",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
 	},
+	"highlighter": {
+		"idle": "civilcraft:item/highlighter",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"hillfold_maul": {
 		"idle": "civilcraft:item/hillfold_maul",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"hive_mace": {
+		"idle": "civilcraft:item/hive_mace",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
@@ -868,6 +1603,15 @@
 		"ticks": 6,
 		"use": "bow"
 	},
+	"hung_bow": {
+		"active": "civilcraft:item/held/hung_bow_active",
+		"idle": "civilcraft:item/hung_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"hush_maul": {
 		"idle": "civilcraft:item/hush_maul",
 		"motion": "hammer",
@@ -880,11 +1624,62 @@
 		"swing": "stab",
 		"ticks": 5
 	},
+	"idle_boom_pole": {
+		"idle": "civilcraft:item/idle_boom_pole",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"idle_feeler_gauge": {
+		"idle": "civilcraft:item/idle_feeler_gauge",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"idle_slewing_spanner": {
+		"idle": "civilcraft:item/idle_slewing_spanner",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"idle_tannoy": {
+		"idle": "civilcraft:item/idle_tannoy",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"inkwell": {
 		"idle": "civilcraft:item/inkwell",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
+	},
+	"insidebone_bone_saw": {
+		"idle": "civilcraft:item/insidebone_bone_saw",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"insidebone_reflex_hammer": {
+		"idle": "civilcraft:item/insidebone_reflex_hammer",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"insidebone_rib_bow": {
+		"active": "civilcraft:item/held/insidebone_rib_bow_active",
+		"idle": "civilcraft:item/insidebone_rib_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"insidebone_traction_splint": {
+		"idle": "civilcraft:item/insidebone_traction_splint",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
 	},
 	"interlock_rod": {
 		"idle": "civilcraft:item/interlock_rod",
@@ -903,6 +1698,33 @@
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
+	},
+	"jetty_bellows_bow": {
+		"active": "civilcraft:item/held/jetty_bellows_bow_active",
+		"idle": "civilcraft:item/jetty_bellows_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"jetty_hand_pump": {
+		"idle": "civilcraft:item/jetty_hand_pump",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"jetty_hooked_pike": {
+		"idle": "civilcraft:item/jetty_hooked_pike",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"jetty_pull_down_axe": {
+		"idle": "civilcraft:item/jetty_pull_down_axe",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
 	},
 	"kelp_axe": {
 		"idle": "civilcraft:item/kelp_axe",
@@ -928,6 +1750,15 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"kite_bow": {
+		"active": "civilcraft:item/held/kite_bow_active",
+		"idle": "civilcraft:item/kite_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"knotted_staff": {
 		"idle": "civilcraft:item/knotted_staff",
 		"motion": "staff",
@@ -945,6 +1776,39 @@
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
+	},
+	"lamplit_bullseye_bow": {
+		"active": "civilcraft:item/held/lamplit_bullseye_bow_active",
+		"idle": "civilcraft:item/lamplit_bullseye_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"lamplit_hanging_hook": {
+		"idle": "civilcraft:item/lamplit_hanging_hook",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"lamplit_mantle_staff": {
+		"idle": "civilcraft:item/lamplit_mantle_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"lamplit_tinder_hoe": {
+		"idle": "civilcraft:item/lamplit_tinder_hoe",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"lamplit_wick_knife": {
+		"idle": "civilcraft:item/lamplit_wick_knife",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
 	},
 	"lapis_axe": {
 		"idle": "civilcraft:item/lapis_axe",
@@ -970,6 +1834,51 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"launch_flare_gun": {
+		"active": "civilcraft:item/held/launch_flare_gun_active",
+		"idle": "civilcraft:item/launch_flare_gun",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"launch_hold_down_clamp": {
+		"idle": "civilcraft:item/launch_hold_down_clamp",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"launch_lightning_rod": {
+		"idle": "civilcraft:item/launch_lightning_rod",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"launch_loudspeaker": {
+		"idle": "civilcraft:item/launch_loudspeaker",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"lead_line": {
+		"active": "civilcraft:item/held/lead_line_active",
+		"idle": "civilcraft:item/lead_line",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"leak_bow": {
+		"active": "civilcraft:item/held/leak_bow_active",
+		"idle": "civilcraft:item/leak_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"letter_knife": {
 		"idle": "civilcraft:item/letter_knife",
 		"motion": "dagger",
@@ -982,17 +1891,104 @@
 		"swing": "stab",
 		"ticks": 5
 	},
+	"letterbox_bow": {
+		"active": "civilcraft:item/held/letterbox_bow_active",
+		"idle": "civilcraft:item/letterbox_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"library_date_stamp": {
+		"idle": "civilcraft:item/library_date_stamp",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"library_paper_knife": {
+		"idle": "civilcraft:item/library_paper_knife",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"library_pneumatic_tube": {
+		"active": "civilcraft:item/held/library_pneumatic_tube_active",
+		"idle": "civilcraft:item/library_pneumatic_tube",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"library_reading_lamp": {
+		"idle": "civilcraft:item/library_reading_lamp",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"library_shelf_hook": {
+		"idle": "civilcraft:item/library_shelf_hook",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
 	"lode_knife": {
 		"idle": "civilcraft:item/lode_knife",
 		"motion": "dagger",
 		"swing": "stab",
 		"ticks": 5
 	},
+	"lodestone_mace": {
+		"idle": "civilcraft:item/lodestone_mace",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"lollipop": {
+		"idle": "civilcraft:item/lollipop",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"long_cable_bow": {
+		"active": "civilcraft:item/held/long_cable_bow_active",
+		"idle": "civilcraft:item/long_cable_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"long_stem": {
 		"idle": "civilcraft:item/long_stem",
 		"motion": "polearm",
 		"swing": "stab",
 		"ticks": 12
+	},
+	"longestday_avenue_pole": {
+		"idle": "civilcraft:item/longestday_avenue_pole",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"longestday_dew_lens": {
+		"idle": "civilcraft:item/longestday_dew_lens",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"longestday_flint_knife": {
+		"idle": "civilcraft:item/longestday_flint_knife",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"longestday_sarsen_maul": {
+		"idle": "civilcraft:item/longestday_sarsen_maul",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
 	},
 	"looking_glass": {
 		"idle": "civilcraft:item/looking_glass",
@@ -1006,11 +2002,47 @@
 		"swing": "stab",
 		"ticks": 8
 	},
+	"lookingin_heavy_lid": {
+		"idle": "civilcraft:item/lookingin_heavy_lid",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"lookingin_lash_pick": {
+		"idle": "civilcraft:item/lookingin_lash_pick",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"lookingin_lashbow": {
+		"active": "civilcraft:item/held/lookingin_lashbow_active",
+		"idle": "civilcraft:item/lookingin_lashbow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"lookingin_sightline": {
+		"idle": "civilcraft:item/lookingin_sightline",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
 	"lull_blade": {
 		"idle": "civilcraft:item/lull_blade",
 		"motion": "greatsword",
 		"swing": "whack",
 		"ticks": 10
+	},
+	"lure_bow": {
+		"active": "civilcraft:item/held/lure_bow_active",
+		"idle": "civilcraft:item/lure_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"magma_axe": {
 		"idle": "civilcraft:item/magma_axe",
@@ -1048,6 +2080,15 @@
 		"swing": "stab",
 		"ticks": 12
 	},
+	"marshal_longbow": {
+		"active": "civilcraft:item/held/marshal_longbow_active",
+		"idle": "civilcraft:item/marshal_longbow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"meniscus_maul": {
 		"idle": "civilcraft:item/meniscus_maul",
 		"motion": "hammer",
@@ -1060,11 +2101,47 @@
 		"swing": "stab",
 		"ticks": 8
 	},
+	"mister": {
+		"idle": "civilcraft:item/mister",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"mjolnir": {
+		"active": "civilcraft:item/held/mjolnir_active",
+		"idle": "civilcraft:item/mjolnir",
+		"motion": "hauler",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 14,
+		"use": "bow"
+	},
+	"mooring_mace": {
+		"idle": "civilcraft:item/mooring_mace",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"mortar_hawk": {
+		"idle": "civilcraft:item/mortar_hawk",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"moss_maul": {
 		"idle": "civilcraft:item/moss_maul",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
+	},
+	"moult_bow": {
+		"active": "civilcraft:item/held/moult_bow_active",
+		"idle": "civilcraft:item/moult_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"mud_axe": {
 		"idle": "civilcraft:item/mud_axe",
@@ -1077,6 +2154,15 @@
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
+	},
+	"n_03_lb": {
+		"active": "civilcraft:item/held/n_03_lb_active",
+		"idle": "civilcraft:item/n_03_lb",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"n_14_mh": {
 		"idle": "civilcraft:item/n_14_mh",
@@ -1108,6 +2194,15 @@
 		"swing": "stab",
 		"ticks": 12
 	},
+	"n_47_rb": {
+		"active": "civilcraft:item/held/n_47_rb_active",
+		"idle": "civilcraft:item/n_47_rb",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"n_51_lh": {
 		"idle": "civilcraft:item/n_51_lh",
 		"motion": "scythe",
@@ -1126,14 +2221,80 @@
 		"swing": "stab",
 		"ticks": 5
 	},
+	"nightlight_curtain_pole": {
+		"idle": "civilcraft:item/nightlight_curtain_pole",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"nightlight_doorstop": {
+		"idle": "civilcraft:item/nightlight_doorstop",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"nightlight_ripper": {
+		"idle": "civilcraft:item/nightlight_ripper",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"nightlight_standard_lamp": {
+		"idle": "civilcraft:item/nightlight_standard_lamp",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"notch_axe": {
 		"idle": "civilcraft:item/notch_axe",
 		"motion": "axe",
 		"swing": "whack",
 		"ticks": 9
 	},
+	"numbered_abacus": {
+		"idle": "civilcraft:item/numbered_abacus",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"numbered_pointer": {
+		"idle": "civilcraft:item/numbered_pointer",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"numbered_row_hoe": {
+		"idle": "civilcraft:item/numbered_row_hoe",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"numbered_stamp_maul": {
+		"idle": "civilcraft:item/numbered_stamp_maul",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"numbered_ticket_punch": {
+		"idle": "civilcraft:item/numbered_ticket_punch",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
 	"obsidian_axe": {
 		"idle": "civilcraft:item/obsidian_axe",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"operator_staff": {
+		"idle": "civilcraft:item/operator_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"outrider_mace": {
+		"idle": "civilcraft:item/outrider_mace",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
@@ -1174,11 +2335,35 @@
 		"swing": "stab",
 		"ticks": 5
 	},
+	"patch_lance": {
+		"idle": "civilcraft:item/patch_lance",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"peephole_bow": {
+		"active": "civilcraft:item/held/peephole_bow_active",
+		"idle": "civilcraft:item/peephole_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"peephole_lance": {
 		"idle": "civilcraft:item/peephole_lance",
 		"motion": "polearm",
 		"swing": "stab",
 		"ticks": 12
+	},
+	"peg_bow": {
+		"active": "civilcraft:item/held/peg_bow_active",
+		"idle": "civilcraft:item/peg_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"peg_mallet": {
 		"idle": "civilcraft:item/peg_mallet",
@@ -1186,17 +2371,47 @@
 		"swing": "whack",
 		"ticks": 14
 	},
+	"peg_spear": {
+		"idle": "civilcraft:item/peg_spear",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"pencil": {
+		"idle": "civilcraft:item/pencil",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
 	"pendulum_bob": {
 		"idle": "civilcraft:item/pendulum_bob",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
 	},
+	"petalfall": {
+		"active": "civilcraft:item/held/petalfall_active",
+		"idle": "civilcraft:item/petalfall",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"pilot_blade": {
 		"idle": "civilcraft:item/pilot_blade",
 		"motion": "greatsword",
 		"swing": "whack",
 		"ticks": 10
+	},
+	"pin_bow": {
+		"active": "civilcraft:item/held/pin_bow_active",
+		"idle": "civilcraft:item/pin_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"pinking_shears": {
 		"idle": "civilcraft:item/pinking_shears",
@@ -1212,6 +2427,12 @@
 	},
 	"piston_maul": {
 		"idle": "civilcraft:item/piston_maul",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"pitchpot_mace": {
+		"idle": "civilcraft:item/pitchpot_mace",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
@@ -1239,6 +2460,45 @@
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
+	},
+	"plumb_spear": {
+		"idle": "civilcraft:item/plumb_spear",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"pointing_trowel": {
+		"idle": "civilcraft:item/pointing_trowel",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"polar_bow": {
+		"active": "civilcraft:item/held/polar_bow_active",
+		"idle": "civilcraft:item/polar_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"popgun_bow": {
+		"active": "civilcraft:item/held/popgun_bow_active",
+		"idle": "civilcraft:item/popgun_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"poseidons_trident": {
+		"active": "civilcraft:item/held/poseidons_trident_active",
+		"idle": "civilcraft:item/poseidons_trident",
+		"motion": "lance",
+		"on": "use",
+		"swing": "stab",
+		"ticks": 12,
+		"use": "bow"
 	},
 	"presiding_gavel": {
 		"idle": "civilcraft:item/presiding_gavel",
@@ -1282,6 +2542,39 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"pyramid_bob_line": {
+		"idle": "civilcraft:item/pyramid_bob_line",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"pyramid_lever": {
+		"idle": "civilcraft:item/pyramid_lever",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"pyramid_rope_bow": {
+		"active": "civilcraft:item/held/pyramid_rope_bow_active",
+		"idle": "civilcraft:item/pyramid_rope_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"pyramid_setting_staff": {
+		"idle": "civilcraft:item/pyramid_setting_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"pyramid_slab_saw": {
+		"idle": "civilcraft:item/pyramid_slab_saw",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
 	"quartz_axe": {
 		"idle": "civilcraft:item/quartz_axe",
 		"motion": "axe",
@@ -1294,11 +2587,59 @@
 		"swing": "whack",
 		"ticks": 8
 	},
+	"ram_mace": {
+		"idle": "civilcraft:item/ram_mace",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"ranks_brush": {
+		"idle": "civilcraft:item/ranks_brush",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"ranks_dagger_axe": {
+		"idle": "civilcraft:item/ranks_dagger_axe",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"ranks_rammer": {
+		"idle": "civilcraft:item/ranks_rammer",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"ranks_straight_sword": {
+		"idle": "civilcraft:item/ranks_straight_sword",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"ranks_unheld_bow": {
+		"active": "civilcraft:item/held/ranks_unheld_bow_active",
+		"idle": "civilcraft:item/ranks_unheld_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"reaping_hook": {
 		"idle": "civilcraft:item/reaping_hook",
 		"motion": "scythe",
 		"swing": "whack",
 		"ticks": 10
+	},
+	"receivers_ledger": {
+		"active": "civilcraft:item/held/receivers_ledger_active",
+		"idle": "civilcraft:item/receivers_ledger",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"reclaim_axe": {
 		"idle": "civilcraft:item/reclaim_axe",
@@ -1336,6 +2677,30 @@
 		"swing": "whack",
 		"ticks": 14
 	},
+	"repotted_graft": {
+		"idle": "civilcraft:item/repotted_graft",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"repotted_mallet": {
+		"idle": "civilcraft:item/repotted_mallet",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"repotted_siphon": {
+		"idle": "civilcraft:item/repotted_siphon",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"repotted_trellis": {
+		"idle": "civilcraft:item/repotted_trellis",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
 	"rerun_staff": {
 		"idle": "civilcraft:item/rerun_staff",
 		"motion": "staff",
@@ -1347,6 +2712,15 @@
 		"motion": "axe",
 		"swing": "whack",
 		"ticks": 9
+	},
+	"return_bow": {
+		"active": "civilcraft:item/held/return_bow_active",
+		"idle": "civilcraft:item/return_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"return_coil": {
 		"idle": "civilcraft:item/return_coil",
@@ -1384,6 +2758,15 @@
 		"swing": "whack",
 		"ticks": 9
 	},
+	"rivet_bow": {
+		"active": "civilcraft:item/held/rivet_bow_active",
+		"idle": "civilcraft:item/rivet_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"rivet_pin": {
 		"idle": "civilcraft:item/rivet_pin",
 		"motion": "dagger",
@@ -1396,6 +2779,18 @@
 		"swing": "stab",
 		"ticks": 5
 	},
+	"roller_maul": {
+		"idle": "civilcraft:item/roller_maul",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"rolling_pin": {
+		"idle": "civilcraft:item/rolling_pin",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
 	"rootstaff": {
 		"idle": "civilcraft:item/rootstaff",
 		"motion": "staff",
@@ -1407,6 +2802,48 @@
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
+	},
+	"rubber_band": {
+		"active": "civilcraft:item/held/rubber_band_active",
+		"idle": "civilcraft:item/rubber_band",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"rubber_band_bow": {
+		"active": "civilcraft:item/held/rubber_band_bow_active",
+		"idle": "civilcraft:item/rubber_band_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"ruler": {
+		"idle": "civilcraft:item/ruler",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"salted_bow": {
+		"active": "civilcraft:item/held/salted_bow_active",
+		"idle": "civilcraft:item/salted_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"same_again": {
+		"active": "civilcraft:item/held/same_again_active",
+		"idle": "civilcraft:item/same_again",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"sapling_rod": {
 		"idle": "civilcraft:item/sapling_rod",
@@ -1425,6 +2862,24 @@
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
+	},
+	"scatterbow": {
+		"active": "civilcraft:item/held/scatterbow_active",
+		"idle": "civilcraft:item/scatterbow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"scorchglass_bow": {
+		"active": "civilcraft:item/held/scorchglass_bow_active",
+		"idle": "civilcraft:item/scorchglass_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"scratching_knife": {
 		"idle": "civilcraft:item/scratching_knife",
@@ -1462,6 +2917,30 @@
 		"swing": "whack",
 		"ticks": 8
 	},
+	"seafront_anchor": {
+		"idle": "civilcraft:item/seafront_anchor",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"seafront_boat_hook": {
+		"idle": "civilcraft:item/seafront_boat_hook",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"seafront_telescope": {
+		"idle": "civilcraft:item/seafront_telescope",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"seafront_whelk_pin": {
+		"idle": "civilcraft:item/seafront_whelk_pin",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
 	"seam_ripper": {
 		"idle": "civilcraft:item/seam_ripper",
 		"motion": "dagger",
@@ -1474,8 +2953,20 @@
 		"swing": "stab",
 		"ticks": 8
 	},
+	"secateurs": {
+		"idle": "civilcraft:item/secateurs",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
 	"second_hand": {
 		"idle": "civilcraft:item/second_hand",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"seed_dibber": {
+		"idle": "civilcraft:item/seed_dibber",
 		"motion": "polearm",
 		"swing": "stab",
 		"ticks": 12
@@ -1491,6 +2982,12 @@
 		"motion": "dagger",
 		"swing": "stab",
 		"ticks": 5
+	},
+	"sharpened_pencil": {
+		"idle": "civilcraft:item/sharpened_pencil",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
 	},
 	"shear_blade": {
 		"idle": "civilcraft:item/shear_blade",
@@ -1528,11 +3025,32 @@
 		"swing": "stab",
 		"ticks": 8
 	},
+	"signal_bow": {
+		"active": "civilcraft:item/held/signal_bow_active",
+		"idle": "civilcraft:item/signal_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"signal_staff": {
+		"idle": "civilcraft:item/signal_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"signing_pen": {
 		"idle": "civilcraft:item/signing_pen",
 		"motion": "rapier",
 		"swing": "whack",
 		"ticks": 8
+	},
+	"sinkhead_mace": {
+		"idle": "civilcraft:item/sinkhead_mace",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
 	},
 	"skeleton_key": {
 		"idle": "civilcraft:item/skeleton_key",
@@ -1540,8 +3058,23 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"skipstone_bow": {
+		"active": "civilcraft:item/held/skipstone_bow_active",
+		"idle": "civilcraft:item/skipstone_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"slag_maul": {
 		"idle": "civilcraft:item/slag_maul",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"sleeping_policeman": {
+		"idle": "civilcraft:item/sleeping_policeman",
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
@@ -1558,6 +3091,36 @@
 		"swing": "stab",
 		"ticks": 8
 	},
+	"smileplease_crop_axe": {
+		"idle": "civilcraft:item/smileplease_crop_axe",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"smileplease_dust_hoe": {
+		"idle": "civilcraft:item/smileplease_dust_hoe",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"smileplease_light_meter": {
+		"idle": "civilcraft:item/smileplease_light_meter",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"smileplease_shutter_knife": {
+		"idle": "civilcraft:item/smileplease_shutter_knife",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"smileplease_tripod": {
+		"idle": "civilcraft:item/smileplease_tripod",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
 	"smokestep_dirk": {
 		"idle": "civilcraft:item/smokestep_dirk",
 		"motion": "dagger",
@@ -1569,6 +3132,12 @@
 		"motion": "axe",
 		"swing": "whack",
 		"ticks": 9
+	},
+	"songbirds_requiem": {
+		"idle": "civilcraft:item/songbirds_requiem",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
 	},
 	"soulwick_censer": {
 		"idle": "civilcraft:item/soulwick_censer",
@@ -1639,6 +3208,51 @@
 		"swing": "stab",
 		"ticks": 12
 	},
+	"spyhole_door_knocker": {
+		"idle": "civilcraft:item/spyhole_door_knocker",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"spyhole_magnifier": {
+		"idle": "civilcraft:item/spyhole_magnifier",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"spyhole_picket_pike": {
+		"idle": "civilcraft:item/spyhole_picket_pike",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"spyhole_washing_line": {
+		"active": "civilcraft:item/held/spyhole_washing_line_active",
+		"idle": "civilcraft:item/spyhole_washing_line",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"stairhorn_bow": {
+		"active": "civilcraft:item/held/stairhorn_bow_active",
+		"idle": "civilcraft:item/stairhorn_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"stale_frame_bow": {
+		"active": "civilcraft:item/held/stale_frame_bow_active",
+		"idle": "civilcraft:item/stale_frame_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"stand_in_bear": {
 		"idle": "civilcraft:item/stand_in_bear",
 		"motion": "hammer",
@@ -1650,6 +3264,18 @@
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
+	},
+	"stapler": {
+		"idle": "civilcraft:item/stapler",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"steel_rule": {
+		"idle": "civilcraft:item/steel_rule",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
 	},
 	"stormcaller_staff": {
 		"idle": "civilcraft:item/stormcaller_staff",
@@ -1675,11 +3301,29 @@
 		"swing": "whack",
 		"ticks": 8
 	},
+	"sunset_bow": {
+		"active": "civilcraft:item/held/sunset_bow_active",
+		"idle": "civilcraft:item/sunset_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"survey_pole": {
 		"idle": "civilcraft:item/survey_pole",
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
+	},
+	"tagline_bow": {
+		"active": "civilcraft:item/held/tagline_bow_active",
+		"idle": "civilcraft:item/tagline_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"tamping_maul": {
 		"idle": "civilcraft:item/tamping_maul",
@@ -1692,6 +3336,30 @@
 		"motion": "axe",
 		"swing": "whack",
 		"ticks": 9
+	},
+	"testcard_boom_pole": {
+		"idle": "civilcraft:item/testcard_boom_pole",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"testcard_clapperboard": {
+		"idle": "civilcraft:item/testcard_clapperboard",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"testcard_still_frame": {
+		"idle": "civilcraft:item/testcard_still_frame",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"testcard_tuning_staff": {
+		"idle": "civilcraft:item/testcard_tuning_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
 	},
 	"tether_axe": {
 		"idle": "civilcraft:item/tether_axe",
@@ -1711,6 +3379,12 @@
 		"swing": "whack",
 		"ticks": 14
 	},
+	"the_one_that_got_away": {
+		"idle": "civilcraft:item/the_one_that_got_away",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
 	"the_other_sabre": {
 		"idle": "civilcraft:item/the_other_sabre",
 		"motion": "greatsword",
@@ -1723,11 +3397,32 @@
 		"swing": "whack",
 		"ticks": 14
 	},
+	"thimble_maul": {
+		"idle": "civilcraft:item/thimble_maul",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
 	"thread_lance": {
 		"idle": "civilcraft:item/thread_lance",
 		"motion": "polearm",
 		"swing": "stab",
 		"ticks": 12
+	},
+	"three_hole_punch": {
+		"idle": "civilcraft:item/three_hole_punch",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"threefold_bow": {
+		"active": "civilcraft:item/held/threefold_bow_active",
+		"idle": "civilcraft:item/threefold_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"ticket_punch": {
 		"idle": "civilcraft:item/ticket_punch",
@@ -1741,6 +3436,12 @@
 		"swing": "stab",
 		"ticks": 12
 	},
+	"tide_ladle": {
+		"idle": "civilcraft:item/tide_ladle",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"tideless_harpoon": {
 		"idle": "civilcraft:item/tideless_harpoon",
 		"motion": "polearm",
@@ -1752,6 +3453,24 @@
 		"motion": "greatsword",
 		"swing": "whack",
 		"ticks": 10
+	},
+	"tine_bow": {
+		"active": "civilcraft:item/held/tine_bow_active",
+		"idle": "civilcraft:item/tine_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"tracing_bow": {
+		"active": "civilcraft:item/held/tracing_bow_active",
+		"idle": "civilcraft:item/tracing_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
 	},
 	"tripod_spear": {
 		"idle": "civilcraft:item/tripod_spear",
@@ -1777,6 +3496,15 @@
 		"swing": "whack",
 		"ticks": 10
 	},
+	"turning_bow": {
+		"active": "civilcraft:item/held/turning_bow_active",
+		"idle": "civilcraft:item/turning_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
 	"tusk_lance": {
 		"idle": "civilcraft:item/tusk_lance",
 		"motion": "polearm",
@@ -1798,11 +3526,146 @@
 		"ticks": 6,
 		"use": "bow"
 	},
+	"underbed_bed_slat": {
+		"idle": "civilcraft:item/underbed_bed_slat",
+		"motion": "greatsword",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"underbed_broomstick": {
+		"idle": "civilcraft:item/underbed_broomstick",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"underbed_dead_torch": {
+		"idle": "civilcraft:item/underbed_dead_torch",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"underbed_hairpin": {
+		"idle": "civilcraft:item/underbed_hairpin",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"underbed_marble_sock": {
+		"idle": "civilcraft:item/underbed_marble_sock",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"undersigned_blotter": {
+		"idle": "civilcraft:item/undersigned_blotter",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"undersigned_letter_knife": {
+		"idle": "civilcraft:item/undersigned_letter_knife",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"undersigned_nib": {
+		"idle": "civilcraft:item/undersigned_nib",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"undersigned_ruled_edge": {
+		"idle": "civilcraft:item/undersigned_ruled_edge",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"undersigned_stamp": {
+		"idle": "civilcraft:item/undersigned_stamp",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"unlit_antenna": {
+		"idle": "civilcraft:item/unlit_antenna",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"unlit_cable_axe": {
+		"idle": "civilcraft:item/unlit_cable_axe",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"unlit_cord_hook": {
+		"idle": "civilcraft:item/unlit_cord_hook",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"unlit_hush_pin": {
+		"idle": "civilcraft:item/unlit_hush_pin",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"unlit_megaphone": {
+		"idle": "civilcraft:item/unlit_megaphone",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"unpicking_shears": {
 		"idle": "civilcraft:item/unpicking_shears",
 		"motion": "dagger",
 		"swing": "stab",
 		"ticks": 5
+	},
+	"updraught_bow": {
+		"active": "civilcraft:item/held/updraught_bow_active",
+		"idle": "civilcraft:item/updraught_bow",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"valhalla_bearded_axe": {
+		"idle": "civilcraft:item/valhalla_bearded_axe",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
+	"valhalla_boar_spear": {
+		"idle": "civilcraft:item/valhalla_boar_spear",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"valhalla_galdr_staff": {
+		"idle": "civilcraft:item/valhalla_galdr_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
+	"valhalla_reaping_hook": {
+		"idle": "civilcraft:item/valhalla_reaping_hook",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"valhalla_seax": {
+		"idle": "civilcraft:item/valhalla_seax",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
+	},
+	"vanity_mirror": {
+		"idle": "civilcraft:item/vanity_mirror",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
 	},
 	"venomous_dagger": {
 		"idle": "civilcraft:item/held/venomous_dagger",
@@ -1812,6 +3675,12 @@
 	},
 	"verge_hoe": {
 		"idle": "civilcraft:item/verge_hoe",
+		"motion": "scythe",
+		"swing": "whack",
+		"ticks": 10
+	},
+	"verge_scythe": {
+		"idle": "civilcraft:item/verge_scythe",
 		"motion": "scythe",
 		"swing": "whack",
 		"ticks": 10
@@ -1827,6 +3696,33 @@
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
+	},
+	"voyage_boat_hook": {
+		"idle": "civilcraft:item/voyage_boat_hook",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"voyage_dinner_gong": {
+		"idle": "civilcraft:item/voyage_dinner_gong",
+		"motion": "hammer",
+		"swing": "whack",
+		"ticks": 14
+	},
+	"voyage_line_thrower": {
+		"active": "civilcraft:item/held/voyage_line_thrower_active",
+		"idle": "civilcraft:item/voyage_line_thrower",
+		"motion": "bow",
+		"on": "use",
+		"swing": "whack",
+		"ticks": 6,
+		"use": "bow"
+	},
+	"voyage_signal_lamp": {
+		"idle": "civilcraft:item/voyage_signal_lamp",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
 	},
 	"walker_cleaver": {
 		"idle": "civilcraft:item/walker_cleaver",
@@ -1846,6 +3742,12 @@
 		"swing": "stab",
 		"ticks": 12
 	},
+	"warming_pan": {
+		"idle": "civilcraft:item/warming_pan",
+		"motion": "axe",
+		"swing": "whack",
+		"ticks": 9
+	},
 	"warp_fang": {
 		"idle": "civilcraft:item/warp_fang",
 		"motion": "dagger",
@@ -1864,17 +3766,35 @@
 		"swing": "whack",
 		"ticks": 9
 	},
+	"watering_can": {
+		"idle": "civilcraft:item/watering_can",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"waterline": {
 		"idle": "civilcraft:item/waterline",
 		"motion": "greatsword",
 		"swing": "whack",
 		"ticks": 10
 	},
+	"weather_pointer": {
+		"idle": "civilcraft:item/weather_pointer",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
+	},
 	"weathervane": {
 		"idle": "civilcraft:item/weathervane",
 		"motion": "staff",
 		"swing": "stab",
 		"ticks": 8
+	},
+	"wedge_knife": {
+		"idle": "civilcraft:item/wedge_knife",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
 	},
 	"weightless_greatsword": {
 		"idle": "civilcraft:item/weightless_greatsword",
@@ -1887,6 +3807,12 @@
 		"motion": "hammer",
 		"swing": "whack",
 		"ticks": 14
+	},
+	"wick_staff": {
+		"idle": "civilcraft:item/wick_staff",
+		"motion": "staff",
+		"swing": "stab",
+		"ticks": 8
 	},
 	"wick_trimmer": {
 		"idle": "civilcraft:item/wick_trimmer",
@@ -1917,6 +3843,18 @@
 		"motion": "axe",
 		"swing": "whack",
 		"ticks": 9
+	},
+	"windsock_lance": {
+		"idle": "civilcraft:item/windsock_lance",
+		"motion": "polearm",
+		"swing": "stab",
+		"ticks": 12
+	},
+	"winkle_pick": {
+		"idle": "civilcraft:item/winkle_pick",
+		"motion": "dagger",
+		"swing": "stab",
+		"ticks": 5
 	},
 	"withered_greatsword": {
 		"idle": "civilcraft:item/withered_greatsword",

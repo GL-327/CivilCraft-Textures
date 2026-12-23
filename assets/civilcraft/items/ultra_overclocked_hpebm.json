@@ -8,16 +8,35 @@
           "firstperson_righthand",
           "firstperson_lefthand",
           "thirdperson_righthand",
-          "thirdperson_lefthand"
+          "thirdperson_lefthand",
+          "head"
         ],
         "model": {
-          "type": "minecraft:condition",
-          "property": "minecraft:using_item",
-          "on_true": {
-            "type": "minecraft:model",
-            "model": "civilcraft:item/held/ultra_overclocked_hpebm_active"
-          },
-          "on_false": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "firstperson_righthand",
+                "firstperson_lefthand",
+                "thirdperson_righthand",
+                "thirdperson_lefthand"
+              ],
+              "model": {
+                "type": "minecraft:condition",
+                "property": "minecraft:using_item",
+                "on_true": {
+                  "type": "minecraft:model",
+                  "model": "civilcraft:item/held/ultra_overclocked_hpebm_active"
+                },
+                "on_false": {
+                  "type": "minecraft:model",
+                  "model": "civilcraft:item/held/ultra_overclocked_hpebm"
+                }
+              }
+            }
+          ],
+          "fallback": {
             "type": "minecraft:model",
             "model": "civilcraft:item/held/ultra_overclocked_hpebm"
           }
@@ -26,7 +45,7 @@
     ],
     "fallback": {
       "type": "minecraft:model",
-      "model": "civilcraft:item/held/ultra_overclocked_hpebm"
+      "model": "civilcraft:item/icon/ultra_overclocked_hpebm"
     }
   }
 }

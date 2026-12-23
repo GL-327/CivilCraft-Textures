@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/flight_box_kite",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15393746
+      }
+    ]
+  }
+}

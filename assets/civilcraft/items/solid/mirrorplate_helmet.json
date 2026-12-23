@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/mirrorplate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 14477554
+      }
+    ]
+  }
+}

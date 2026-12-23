@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/numbered_tagged",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15259808
+      }
+    ]
+  }
+}

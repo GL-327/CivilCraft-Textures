@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/smileplease_sunday",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13214282
+      }
+    ]
+  }
+}

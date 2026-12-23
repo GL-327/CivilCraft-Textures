@@ -1,0 +1,68 @@
+{
+	"ambientocclusion": false,
+	"textures": {
+		"0": "civilcraft:block/flight_wire",
+		"particle": "civilcraft:block/flight_wire"
+	},
+	"elements": [
+		{
+			"from": [
+				-3.323708498984761,
+				7.2,
+				7.2
+			],
+			"to": [
+				19.32370849898476,
+				8.8,
+				8.8
+			],
+			"faces": {
+				"up": {
+					"uv": [
+						0,
+						0,
+						16,
+						1.6
+					],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [
+						0,
+						4,
+						16,
+						5.6
+					],
+					"texture": "#0"
+				},
+				"north": {
+					"uv": [
+						0,
+						8,
+						16,
+						9.6
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						0,
+						12,
+						16,
+						13.6
+					],
+					"texture": "#0"
+				}
+			},
+			"rotation": {
+				"origin": [
+					8,
+					8,
+					8
+				],
+				"axis": "z",
+				"angle": 45
+			}
+		}
+	]
+}

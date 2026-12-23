@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/signatory_helmet",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 2046508
+      }
+    ]
+  }
+}

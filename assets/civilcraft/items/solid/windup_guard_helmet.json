@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/windup_guard",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 12597294
+      }
+    ]
+  }
+}

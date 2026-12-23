@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "civilcraft:item/icon/key_to_the_city"
+	}
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/lamp_room_helmet",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15723485
+      }
+    ]
+  }
+}

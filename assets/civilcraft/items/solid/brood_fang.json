@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/brood_fang",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 3877455
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:closedown_tube"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:closedown_tube"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:leather",
+        "dyeable": {
+          "color_when_undyed": 10511680
+        }
+      },
+      {
+        "texture": "minecraft:leather_overlay"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "civilcraft:closedown_tube"
+      }
+    ]
+  }
+}

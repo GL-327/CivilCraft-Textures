@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/scanfault",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 2897232
+      }
+    ]
+  }
+}

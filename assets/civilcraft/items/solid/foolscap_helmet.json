@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/foolscap",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15130828
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+ "textures": {
+  "0": "civilcraft:item/fx/orb_soft_rim",
+  "1": "civilcraft:item/fx/orb_soft",
+  "2": "civilcraft:item/fx/orb_soft_core",
+  "particle": "civilcraft:item/fx/orb_soft"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "shade": false,
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    8.05,
+    0.0
+   ],
+   "to": [
+    16.0,
+    8.05,
+    16.0
+   ],
+   "shade": false,
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#1",
+     "tintindex": 1
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    7.95,
+    0.0
+   ],
+   "to": [
+    16.0,
+    7.95,
+    16.0
+   ],
+   "shade": false,
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#1",
+     "tintindex": 1
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    8.1,
+    0.0
+   ],
+   "to": [
+    16.0,
+    8.1,
+    16.0
+   ],
+   "shade": false,
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#2",
+     "tintindex": 2
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    7.9,
+    0.0
+   ],
+   "to": [
+    16.0,
+    7.9,
+    16.0
+   ],
+   "shade": false,
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#2",
+     "tintindex": 2
+    }
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "none": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

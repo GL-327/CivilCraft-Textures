@@ -1,0 +1,39 @@
+{
+	"parent": "civilcraft:item/abyssal_longbow",
+	"display": {
+		"firstperson_righthand": {
+			"rotation": [
+				26.472,
+				-53.318,
+				-0.823
+			],
+			"translation": [
+				4.433,
+				-0.464,
+				-9.823
+			],
+			"scale": [
+				0.425,
+				0.425,
+				0.425
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				-153.528,
+				53.318,
+				-179.177
+			],
+			"translation": [
+				4.433,
+				-0.464,
+				-9.823
+			],
+			"scale": [
+				0.425,
+				0.425,
+				0.425
+			]
+		}
+	}
+}

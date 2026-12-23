@@ -1,0 +1,8 @@
+{
+	"parent": "minecraft:block/inner_stairs",
+	"textures": {
+		"bottom": "civilcraft:block/pyramid_casing",
+		"top": "civilcraft:block/pyramid_casing",
+		"side": "civilcraft:block/pyramid_casing"
+	}
+}

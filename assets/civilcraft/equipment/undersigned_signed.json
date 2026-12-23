@@ -1,0 +1,30 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "civilcraft:undersigned_signed"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "civilcraft:undersigned_signed"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:leather",
+        "dyeable": {
+          "color_when_undyed": 10511680
+        }
+      },
+      {
+        "texture": "minecraft:leather_overlay"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "civilcraft:undersigned_signed"
+      }
+    ]
+  }
+}

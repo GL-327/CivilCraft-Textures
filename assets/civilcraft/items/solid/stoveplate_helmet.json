@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/stoveplate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 4081238
+      }
+    ]
+  }
+}

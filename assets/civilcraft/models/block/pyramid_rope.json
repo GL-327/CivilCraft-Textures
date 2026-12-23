@@ -1,0 +1,126 @@
+{
+	"textures": {
+		"0": "civilcraft:block/pyramid_rope",
+		"particle": "civilcraft:block/pyramid_rope"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				0,
+				6
+			],
+			"to": [
+				16,
+				2,
+				10
+			],
+			"faces": {
+				"up": {
+					"uv": [
+						0,
+						0,
+						16,
+						4
+					],
+					"texture": "#0"
+				},
+				"north": {
+					"uv": [
+						0,
+						4,
+						16,
+						6
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						0,
+						6,
+						16,
+						8
+					],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [
+						0,
+						0,
+						4,
+						2
+					],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [
+						0,
+						0,
+						4,
+						2
+					],
+					"texture": "#0"
+				}
+			}
+		},
+		{
+			"from": [
+				0,
+				2,
+				7
+			],
+			"to": [
+				16,
+				3,
+				9
+			],
+			"faces": {
+				"up": {
+					"uv": [
+						0,
+						9,
+						16,
+						11
+					],
+					"texture": "#0"
+				},
+				"north": {
+					"uv": [
+						0,
+						11,
+						16,
+						12
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						0,
+						12,
+						16,
+						13
+					],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [
+						0,
+						0,
+						2,
+						1
+					],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [
+						0,
+						0,
+						2,
+						1
+					],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}

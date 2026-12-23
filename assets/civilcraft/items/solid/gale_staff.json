@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/gale_staff",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 12578815
+      }
+    ]
+  }
+}

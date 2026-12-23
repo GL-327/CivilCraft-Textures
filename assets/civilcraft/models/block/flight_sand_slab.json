@@ -1,0 +1,8 @@
+{
+	"parent": "minecraft:block/slab",
+	"textures": {
+		"bottom": "civilcraft:block/flight_sand",
+		"top": "civilcraft:block/flight_sand",
+		"side": "civilcraft:block/flight_sand"
+	}
+}

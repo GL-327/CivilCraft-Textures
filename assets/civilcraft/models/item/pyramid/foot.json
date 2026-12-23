@@ -1,0 +1,1 @@
+{"textures":{"0":"civilcraft:item/pyramid/foot","particle":"civilcraft:item/pyramid/foot"},"elements":[{"from":[0,8,0],"to":[16,8,16],"faces":{"up":{"uv":[0,0,16,16],"texture":"#0"},"down":{"uv":[0,16,16,0],"texture":"#0"}},"shade_direction_override":"up"}],"display":{"fixed":{"rotation":[0,180,0]}}}

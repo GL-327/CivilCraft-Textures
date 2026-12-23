@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/unread",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15261118
+      }
+    ]
+  }
+}

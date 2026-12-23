@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/postmark_helmet",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16049862
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "textures": {
+    "0": "civilcraft:item/mob/closedown_afterimage_head",
+    "particle": "civilcraft:item/mob/closedown_afterimage_head"
+  },
+  "elements": []
+}

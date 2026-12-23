@@ -5,7 +5,17 @@
   "tints": [
    {
     "type": "minecraft:custom_model_data",
+    "index": 1,
+    "default": 16777215
+   },
+   {
+    "type": "minecraft:custom_model_data",
     "index": 0,
+    "default": 16777215
+   },
+   {
+    "type": "minecraft:custom_model_data",
+    "index": 2,
     "default": 16777215
    }
   ]

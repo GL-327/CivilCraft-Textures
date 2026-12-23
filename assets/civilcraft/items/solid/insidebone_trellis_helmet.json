@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/insidebone_trellis",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15128770
+      }
+    ]
+  }
+}

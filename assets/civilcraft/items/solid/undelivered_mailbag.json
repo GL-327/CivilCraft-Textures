@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/undelivered_mailbag",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 5982778
+      }
+    ]
+  }
+}

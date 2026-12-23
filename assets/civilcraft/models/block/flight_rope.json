@@ -1,0 +1,68 @@
+{
+	"ambientocclusion": false,
+	"textures": {
+		"0": "civilcraft:block/flight_rope",
+		"particle": "civilcraft:block/flight_rope"
+	},
+	"elements": [
+		{
+			"from": [
+				-3.323708498984761,
+				5.9,
+				5.9
+			],
+			"to": [
+				19.32370849898476,
+				10.1,
+				10.1
+			],
+			"faces": {
+				"up": {
+					"uv": [
+						0,
+						0,
+						16,
+						4
+					],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [
+						0,
+						4,
+						16,
+						8
+					],
+					"texture": "#0"
+				},
+				"north": {
+					"uv": [
+						0,
+						8,
+						16,
+						12
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						0,
+						12,
+						16,
+						16
+					],
+					"texture": "#0"
+				}
+			},
+			"rotation": {
+				"origin": [
+					8,
+					8,
+					8
+				],
+				"axis": "z",
+				"angle": 45
+			}
+		}
+	]
+}

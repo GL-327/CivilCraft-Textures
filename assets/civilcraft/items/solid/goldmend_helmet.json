@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/goldmend",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 6200456
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/seafront_deckchair",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15122490
+      }
+    ]
+  }
+}

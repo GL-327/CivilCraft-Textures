@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/pyramid_cased",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15328210
+      }
+    ]
+  }
+}

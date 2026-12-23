@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/jetty_jettied",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15590606
+      }
+    ]
+  }
+}

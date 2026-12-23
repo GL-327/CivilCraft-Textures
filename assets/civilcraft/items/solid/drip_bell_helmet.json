@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/drip_bell",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 8373478
+      }
+    ]
+  }
+}

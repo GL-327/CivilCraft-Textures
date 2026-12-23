@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/lookingin_lidwatch",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13077113
+      }
+    ]
+  }
+}

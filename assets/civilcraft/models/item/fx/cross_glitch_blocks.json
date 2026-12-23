@@ -1,6 +1,8 @@
 {
  "textures": {
-  "0": "civilcraft:item/fx/glitch_blocks",
+  "0": "civilcraft:item/fx/glitch_blocks_rim",
+  "1": "civilcraft:item/fx/glitch_blocks",
+  "2": "civilcraft:item/fx/glitch_blocks_core",
   "particle": "civilcraft:item/fx/glitch_blocks"
  },
  "elements": [
@@ -71,6 +73,206 @@
      ],
      "texture": "#0",
      "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    0.0,
+    7.95
+   ],
+   "to": [
+    16.0,
+    16.0,
+    7.95
+   ],
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#1",
+     "tintindex": 1
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    0.0,
+    8.05
+   ],
+   "to": [
+    16.0,
+    16.0,
+    8.05
+   ],
+   "shade": false,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#1",
+     "tintindex": 1
+    }
+   }
+  },
+  {
+   "from": [
+    8.05,
+    0.0,
+    0.0
+   ],
+   "to": [
+    8.05,
+    16.0,
+    16.0
+   ],
+   "shade": false,
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#1",
+     "tintindex": 1
+    }
+   }
+  },
+  {
+   "from": [
+    7.95,
+    0.0,
+    0.0
+   ],
+   "to": [
+    7.95,
+    16.0,
+    16.0
+   ],
+   "shade": false,
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#1",
+     "tintindex": 1
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    0.0,
+    7.9
+   ],
+   "to": [
+    16.0,
+    16.0,
+    7.9
+   ],
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#2",
+     "tintindex": 2
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    0.0,
+    8.1
+   ],
+   "to": [
+    16.0,
+    16.0,
+    8.1
+   ],
+   "shade": false,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#2",
+     "tintindex": 2
+    }
+   }
+  },
+  {
+   "from": [
+    8.1,
+    0.0,
+    0.0
+   ],
+   "to": [
+    8.1,
+    16.0,
+    16.0
+   ],
+   "shade": false,
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#2",
+     "tintindex": 2
+    }
+   }
+  },
+  {
+   "from": [
+    7.9,
+    0.0,
+    0.0
+   ],
+   "to": [
+    7.9,
+    16.0,
+    16.0
+   ],
+   "shade": false,
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#2",
+     "tintindex": 2
     }
    }
   }

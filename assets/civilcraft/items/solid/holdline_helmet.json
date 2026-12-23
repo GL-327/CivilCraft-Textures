@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/holdline",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15261636
+      }
+    ]
+  }
+}

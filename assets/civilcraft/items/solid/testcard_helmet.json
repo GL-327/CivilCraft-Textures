@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/testcard",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15257696
+      }
+    ]
+  }
+}

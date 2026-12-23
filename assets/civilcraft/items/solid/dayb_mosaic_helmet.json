@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "civilcraft:item/head/dayb_mosaic",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 12075054
+      }
+    ]
+  }
+}
